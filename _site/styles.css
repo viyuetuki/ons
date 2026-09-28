@@ -13,6 +13,7 @@
   --ons-blue: #2878b8;
   --ons-dark: #20252b;
   --ons-navy-blue: #1b3c5d;
+  --ons-tree-blue: #0277b5;
 
   --ons-light-blue: #dceef7;
   --ons-lilac: #ddd4ec;
@@ -137,7 +138,7 @@ body {
 }
 
 .hero-title .symposium-title {
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
 }
 
 
@@ -972,7 +973,7 @@ body {
 .join-eyebrow {
   margin: 0 0 1rem 0;
 
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
 
   font-size: 0.8rem;
 
