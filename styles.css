@@ -9,15 +9,17 @@
    ========================================================== */
 
 :root {
-  --ons-red: #c80019;
-  --ons-blue: #2878b8;
+  --ons-red: #9b1616;
+  --ons-light-red: #e79998;
+  --ons-blue: #175a83;
   --ons-dark: #20252b;
-  --ons-navy-blue: #1b3c5d;
-  --ons-tree-blue: #0277b5;
+  --ons-tree-blue: #a1c8de;
+  --ons-lilas: #9978b3;
+  --ons-rose: #b95077;
 
   --ons-light-blue: #dceef7;
   --ons-lilac: #ddd4ec;
-  --ons-pink: #f0ced4;
+  --ons-pink: #32070f;
 
   --stat-blue: #9fd1eb;
   --stat-purple: #c990bd;
@@ -80,9 +82,9 @@ body {
     linear-gradient(
       115deg,
       #d9edf7 0%,
-      #dceaf4 25%,
-      #e4d7e8 53%,
-      #efd2da 67%,
+      #dceaf4 10%,
+      #e4d7e8 20%,
+      #efd2da 70%,
       #d8eaf5 100%
     );
 }
@@ -148,7 +150,7 @@ body {
   margin-top: 2rem;
   margin-bottom: 0;
 
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
 
   font-size: clamp(1.25rem, 2vw, 2rem);
 
@@ -243,6 +245,18 @@ body {
 }
 
 
+.event-logo {
+  margin: 0 0 1.5rem;
+}
+
+.event-logo img {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+
+
 .event-label {
   margin: 0 0 0.75rem 0;
 
@@ -326,7 +340,7 @@ body {
 .glance-section h2 {
   margin: 0;
 
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
 
   font-family:
     "Arial Narrow",
@@ -521,7 +535,7 @@ body {
 }
 
 .word.blue {
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
 }
 
 
@@ -592,7 +606,7 @@ body {
   left: 8%;
   top: 12%;
 
-  color: var(--ons-red);
+  color: var(--ons-light-red);
   font-size: clamp(2rem, 4vw, 4rem);
 
   animation-delay: -1s;
@@ -603,7 +617,7 @@ body {
   right: 12%;
   top: 10%;
 
-  color: var(--ons-blue);
+  color: var(--ons-rose);
   font-size: clamp(1.3rem, 2.5vw, 2.5rem);
 
   animation-delay: -4s;
@@ -614,7 +628,7 @@ body {
   left: 25%;
   top: 30%;
 
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
   font-size: clamp(2.2rem, 4.5vw, 4.5rem);
 
   animation-delay: -2s;
@@ -625,7 +639,7 @@ body {
   right: 8%;
   top: 35%;
 
-  color: var(--ons-red);
+  color: var(--ons-light-red);
   font-size: clamp(1.6rem, 3vw, 3rem);
 
   animation-delay: -5s;
@@ -658,7 +672,7 @@ body {
   right: 5%;
   top: 64%;
 
-  color: var(--ons-blue);
+  color: var(--ons-lilas);
   font-size: clamp(2rem, 4vw, 4rem);
 
   animation-delay: -1.5s;
@@ -669,7 +683,7 @@ body {
   left: 15%;
   top: 76%;
 
-  color: var(--ons-red);
+  color: var(--ons-rose);
   font-size: clamp(1.8rem, 3.5vw, 3.5rem);
 
   animation-delay: -4.5s;
@@ -680,7 +694,7 @@ body {
   right: 18%;
   top: 85%;
 
-  color: var(--ons-red);
+  color: var(--ons-tree-blue);
   font-size: clamp(1.3rem, 2.5vw, 2.5rem);
 
   animation-delay: -2.5s;
@@ -947,9 +961,9 @@ body {
     linear-gradient(
       115deg,
       #d9edf7 0%,
-      #dceaf4 25%,
-      #e4d7e8 53%,
-      #efd2da 67%,
+      #dceaf4 10%,
+      #e4d7e8 20%,
+      #efd2da 70%,
       #d8eaf5 100%
     );
 }
@@ -1005,7 +1019,7 @@ body {
 
 
 .join-section h2 .join-title-event {
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
 }
 
 
@@ -1095,7 +1109,7 @@ body {
 .join-question {
   margin: 0 0 2rem 0;
 
-  color: var(--ons-blue);
+  color: var(--ons-tree-blue);
 
   font-size: 1.25rem;
 

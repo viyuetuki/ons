@@ -8,8 +8,7 @@ page-layout: full
 <div class="hero-main">
 <p class="hero-title">
 <span>OIST</span>
-<span>NEUROSCIENCE</span>
-<span class="symposium-title">SYMPOSIUM '26</span>
+<span class="symposium-title"><span>NEUROSCIENCE</span>SYMPOSIUM '26</span>
 </p>
 
 <p class="hero-tagline">A space to share, connect, and discover</p>
@@ -27,6 +26,10 @@ REGISTER NOW
 </div>
 
 <div class="hero-event">
+<p class="event-logo">
+<img src="images/gajumaru_neuron_v1.1.png" alt="ONS 2026 logo">
+</p>
+
 <p class="event-label">SAVE THE DATE</p>
 
 <p class="event-date">
@@ -254,7 +257,7 @@ REGISTER HERE:
 </div>
 
 <p class="registration-deadline">
-<strong>REGISTRATION DEADLINE:</strong> <strike>(OCTOBER 2)</strike> &#8594; OCTOBER 10<br>
+<strong>REGISTRATION DEADLINE:</strong> <strike>(OCTOBER 2)</strike> &#8594; OCTOBER 9<br>
 Applies to all participant groups.
 </p>
 
@@ -267,7 +270,7 @@ Applies to all participant groups.
 
 <div class="footer-organizer">
 <span>Organized by</span>
-<strong>ONC</strong>
+<strong>OIST Neuroscience Community</strong>
 </div>
 
 <div class="footer-contact">
