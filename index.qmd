@@ -257,8 +257,8 @@ REGISTER HERE:
 </div>
 
 <p class="registration-deadline">
-<strong>REGISTRATION DEADLINE:</strong> <strike>(OCTOBER 2)</strike> &#8594; OCTOBER 9<br>
-Applies to all participant groups.
+<strong>REGISTRATION DEADLINE - OIST, RIKEN and KEIO:</strong> <strike>(OCTOBER 2)</strike> &#8594; OCTOBER 9<br>
+<strong>REGISTRATION DEADLINE - RYUDAI:</strong> <strike>(OCTOBER 9)</strike> &#8594; OCTOBER 16
 </p>
 
 </div>
