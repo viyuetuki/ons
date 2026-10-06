@@ -7,10 +7,12 @@ website:
   description: "Annual symposium on neuroscience research at OIST"
   navbar:
     title: "ONS"
-    logo: "images/gajumaru_neuron_v1.1.png"
+    logo: "images/ons_logo_5.png"
     left:
       - href: index.qmd
         text: Home
+      - href: organizing_committee.qmd
+        text: Committee
       #- href: about.qmd
       #  text: About
 

@@ -1,0 +1,105 @@
+---
+page-layout: full
+---
+
+<section class="hero">
+<div class="hero-inner">
+
+<div class="hero-main">
+<p class="hero-title">
+<span>Organizing Committee 2026</span>
+</p>
+
+<p class="hero-tagline">
+Meet the team behind the second OIST Neuroscience Symposium.
+</p>
+</div>
+
+<div class="hero-event">
+<p class="event-logo">
+<img src="images/gajumaru_neuron_v1.1.png" alt="ONS 2026 logo">
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="committee-section">
+<div class="committee-inner">
+
+<p class="section-eyebrow">THE PEOPLE BEHIND ONS 2026</p>
+<h1>Organizing Committee</h1>
+
+<div class="committee-layout">
+<div class="committee-photo">
+<img src="images/ons2026_organizing_committee.jpeg" alt="ONS 2026 Organizing Committee">
+</div>
+
+<div class="committee-grid">
+<article class="committee-member">
+<h2>Gideon A. Sarpong</h2>
+<p>Wickens Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Ines Ribeiro</h2>
+<p>Fukunaga Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Pedro Castelhanito</h2>
+<p>Reiter Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Hannah Pullen</h2>
+<p>Goda Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Miyu Nambu</h2>
+<p>Wickens Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Dmitrii Shipkov</h2>
+<p>Yoshida Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Tomohiko Taniguchi</h2>
+<p>Yoshida Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Vitoria Yumi Uetuki Nicoleti</h2>
+<p>Fukunaga Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Taha Fakharian</h2>
+<p>Yamada Unit</p>
+</article>
+
+<article class="committee-member">
+<h2>Paulette Garcia Andaluz</h2>
+<p>Goda Unit</p>
+</article>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="footer-inner">
+
+<div class="footer-contact">
+<span>CONTACT US</span>
+<a href="mailto:oistneuroscienceclub@365groups.oist.jp">
+oistneuroscienceclub@365groups.oist.jp
+</a>
+</div>
+
+</div>
+</footer>
