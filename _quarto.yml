@@ -11,6 +11,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: index.qmd#program
+        text: Program
       #- href: about.qmd
       #  text: About
 

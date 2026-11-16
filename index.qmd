@@ -48,6 +48,308 @@ Okinawa, Japan
 </section>
 
 
+<!-- =========================================
+     PROGRAM — ONS 2026
+     Source: Figma "ONS-2026" › "Program v2 - summary"
+     Each slot: data-type (talk | invited | workshop | break | ceremony),
+     data-start / data-end (HH:MM, OIST local time), --dur = minutes.
+     ========================================= -->
+
+```{=html}
+<section id="program" class="program-section">
+<div class="program-inner">
+
+<div class="program-head">
+<div>
+<p class="section-eyebrow">DECEMBER 7–8 · OIST</p>
+<h2>THE <span>PROGRAM</span></h2>
+<p class="program-intro">
+Two days of short talks, workshops, invited speakers and posters.
+<span class="program-countdown" data-countdown hidden></span>
+</p>
+</div>
+
+<div class="program-legend" role="group" aria-label="Highlight a session type">
+<button type="button" class="legend-chip" data-filter="talk" aria-pressed="false"><i></i>Short talks</button>
+<button type="button" class="legend-chip" data-filter="workshop" aria-pressed="false"><i></i>Workshops</button>
+<button type="button" class="legend-chip" data-filter="invited" aria-pressed="false"><i></i>Invited speaker</button>
+<button type="button" class="legend-chip" data-filter="break" aria-pressed="false"><i></i>Breaks &amp; posters</button>
+</div>
+</div>
+
+<div class="program-tabs" role="tablist" aria-label="Choose a day">
+<button type="button" role="tab" class="program-tab" id="tab-day-1" aria-controls="day-1" aria-selected="true">
+<span>DAY 01</span><strong>DEC 7</strong>
+</button>
+<button type="button" role="tab" class="program-tab" id="tab-day-2" aria-controls="day-2" aria-selected="false" tabindex="-1">
+<span>DAY 02</span><strong>DEC 8</strong>
+</button>
+</div>
+
+<div class="program-days">
+
+<article class="program-day is-active" id="day-1" role="tabpanel" aria-labelledby="tab-day-1" data-date="2026-12-07">
+<header class="program-day-head">
+<span class="day-num">DAY 01</span>
+<span class="day-date">DEC 7</span>
+<span class="day-weekday">MONDAY</span>
+</header>
+
+<ol class="timeline">
+<li class="slot" data-type="ceremony" data-start="09:00" data-end="09:20" style="--dur:20">
+<time class="slot-time">09:00</time>
+<div class="slot-card">
+<span class="slot-title">Welcome from the Area Chair for Life Sciences</span>
+<span class="slot-meta">09:00–09:20</span>
+</div>
+</li>
+<li class="slot" data-type="talk" data-start="09:20" data-end="10:40" style="--dur:80">
+<time class="slot-time">09:20</time>
+<div class="slot-card">
+<span class="slot-kind">SESSION 1</span>
+<span class="slot-title">Short Talks</span>
+<span class="slot-meta">09:20–10:40 · 80 min</span>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="10:40" data-end="11:00" style="--dur:20">
+<time class="slot-time">10:40</time>
+<div class="slot-card">
+<span class="slot-title">Coffee break</span>
+</div>
+</li>
+<li class="slot" data-type="talk" data-start="11:00" data-end="12:30" style="--dur:90">
+<time class="slot-time">11:00</time>
+<div class="slot-card">
+<span class="slot-kind">SESSION 2</span>
+<span class="slot-title">Short Talks</span>
+<span class="slot-meta">11:00–12:30 · 90 min</span>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="12:30" data-end="13:30" style="--dur:60">
+<time class="slot-time">12:30</time>
+<div class="slot-card">
+<span class="slot-title">Lunch</span>
+<span class="slot-meta">12:30–13:30</span>
+</div>
+</li>
+<li class="slot" data-type="workshop" data-start="13:30" data-end="15:00" style="--dur:90">
+<time class="slot-time">13:30</time>
+<div class="slot-card">
+<span class="slot-kind">HANDS-ON</span>
+<span class="slot-title">Workshops</span>
+<span class="slot-meta">13:30–15:00 · 90 min</span>
+</div>
+</li>
+<li class="slot" data-type="invited" data-start="15:00" data-end="16:00" style="--dur:60">
+<time class="slot-time">15:00</time>
+<div class="slot-card">
+<span class="slot-title">Invited Speaker</span>
+<span class="slot-meta">15:00–16:00 · 60 min</span>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="16:00" data-end="17:30" style="--dur:90">
+<time class="slot-time">16:00</time>
+<div class="slot-card">
+<span class="slot-title">Poster session &amp; coffee break</span>
+<span class="slot-meta">16:00–17:30</span>
+</div>
+</li>
+</ol>
+<p class="timeline-end"><time>17:30</time> End of day 1</p>
+</article>
+
+<article class="program-day" id="day-2" role="tabpanel" aria-labelledby="tab-day-2" data-date="2026-12-08">
+<header class="program-day-head">
+<span class="day-num">DAY 02</span>
+<span class="day-date">DEC 8</span>
+<span class="day-weekday">TUESDAY</span>
+</header>
+
+<ol class="timeline">
+<li class="slot" data-type="break" data-start="09:00" data-end="09:20" style="--dur:20">
+<time class="slot-time">09:00</time>
+<div class="slot-card">
+<span class="slot-title">Check-in</span>
+</div>
+</li>
+<li class="slot" data-type="talk" data-start="09:20" data-end="10:40" style="--dur:80">
+<time class="slot-time">09:20</time>
+<div class="slot-card">
+<span class="slot-kind">SESSION 3</span>
+<span class="slot-title">Short Talks</span>
+<span class="slot-meta">09:20–10:40 · 80 min</span>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="10:40" data-end="11:00" style="--dur:20">
+<time class="slot-time">10:40</time>
+<div class="slot-card">
+<span class="slot-title">Coffee break</span>
+</div>
+</li>
+<li class="slot" data-type="talk" data-start="11:00" data-end="12:30" style="--dur:90">
+<time class="slot-time">11:00</time>
+<div class="slot-card">
+<span class="slot-kind">SESSION 4</span>
+<span class="slot-title">Short Talks</span>
+<span class="slot-meta">11:00–12:30 · 90 min</span>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="12:30" data-end="13:30" style="--dur:60">
+<time class="slot-time">12:30</time>
+<div class="slot-card">
+<span class="slot-title">Lunch</span>
+<span class="slot-meta">12:30–13:30</span>
+</div>
+</li>
+<li class="slot" data-type="workshop" data-start="13:30" data-end="15:00" style="--dur:90">
+<time class="slot-time">13:30</time>
+<div class="slot-card">
+<span class="slot-kind">HANDS-ON</span>
+<span class="slot-title">Workshops</span>
+<span class="slot-meta">13:30–15:00 · 90 min</span>
+</div>
+</li>
+<li class="slot" data-type="invited" data-start="15:00" data-end="16:00" style="--dur:60">
+<time class="slot-time">15:00</time>
+<div class="slot-card">
+<span class="slot-title">Invited Speaker</span>
+<span class="slot-meta">15:00–16:00 · 60 min</span>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="16:00" data-end="17:30" style="--dur:90">
+<time class="slot-time">16:00</time>
+<div class="slot-card">
+<span class="slot-title">Poster session &amp; coffee break</span>
+<span class="slot-meta">16:00–17:30</span>
+</div>
+</li>
+<li class="slot" data-type="ceremony" data-start="17:30" data-end="23:59" style="--dur:40">
+<time class="slot-time">17:30</time>
+<div class="slot-card">
+<span class="slot-title">Closing remarks &amp; awards</span>
+</div>
+</li>
+<li class="slot" data-type="ceremony" style="--dur:40">
+<time class="slot-time">then</time>
+<div class="slot-card">
+<span class="slot-title">Social gathering</span>
+<span class="slot-meta">Right after the closing session</span>
+</div>
+</li>
+</ol>
+</article>
+
+</div>
+
+</div>
+</section>
+
+<script>
+(function () {
+  var section = document.getElementById('program');
+  if (!section) return;
+
+  var tabs = Array.prototype.slice.call(section.querySelectorAll('.program-tab'));
+  var days = Array.prototype.slice.call(section.querySelectorAll('.program-day'));
+  var chips = Array.prototype.slice.call(section.querySelectorAll('.legend-chip'));
+
+  /* ---------- Day tabs (used on narrow screens) ---------- */
+  function selectDay(index, focus) {
+    tabs.forEach(function (tab, i) {
+      var on = i === index;
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+      days[i].classList.toggle('is-active', on);
+      if (on && focus) tab.focus();
+    });
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { selectDay(i); });
+    tab.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        selectDay((i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length, true);
+      }
+    });
+  });
+
+  /* ---------- Legend chips highlight one session type ---------- */
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var type = chip.getAttribute('data-filter');
+      var active = section.getAttribute('data-highlight') === type;
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      if (active) {
+        section.removeAttribute('data-highlight');
+      } else {
+        section.setAttribute('data-highlight', type);
+        chip.setAttribute('aria-pressed', 'true');
+      }
+    });
+  });
+
+  /* ---------- Live "now" marker, in OIST (Japan) time ---------- */
+  function okinawaNow() {
+    var parts = {};
+    new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    }).formatToParts(new Date()).forEach(function (p) { parts[p.type] = p.value; });
+    return {
+      date: parts.year + '-' + parts.month + '-' + parts.day,
+      minutes: parseInt(parts.hour, 10) * 60 + parseInt(parts.minute, 10)
+    };
+  }
+  function toMinutes(hhmm) {
+    var t = hhmm.split(':');
+    return parseInt(t[0], 10) * 60 + parseInt(t[1], 10);
+  }
+
+  var countdown = section.querySelector('[data-countdown]');
+
+  function update() {
+    var now = okinawaNow();
+    var firstDate = days[0].getAttribute('data-date');
+    var lastDate = days[days.length - 1].getAttribute('data-date');
+
+    days.forEach(function (day, i) {
+      var date = day.getAttribute('data-date');
+      var isToday = date === now.date;
+      day.classList.toggle('is-today', isToday);
+      if (isToday) selectDay(i);
+
+      day.querySelectorAll('.slot[data-start]').forEach(function (slot) {
+        var start = toMinutes(slot.getAttribute('data-start'));
+        var end = toMinutes(slot.getAttribute('data-end'));
+        var past = date < now.date || (isToday && now.minutes >= end);
+        var live = isToday && now.minutes >= start && now.minutes < end;
+        slot.classList.toggle('is-past', past);
+        slot.classList.toggle('is-now', live);
+      });
+    });
+
+    if (countdown) {
+      var msPerDay = 86400000;
+      var daysLeft = Math.round((Date.parse(firstDate) - Date.parse(now.date)) / msPerDay);
+      if (daysLeft > 0) {
+        countdown.textContent = daysLeft === 1 ? 'Starts tomorrow!' : daysLeft + ' days to go.';
+        countdown.hidden = false;
+      } else if (now.date <= lastDate) {
+        countdown.textContent = 'Happening now — live sessions are highlighted below.';
+        countdown.hidden = false;
+      } else {
+        countdown.hidden = true;
+      }
+    }
+  }
+
+  update();
+  setInterval(update, 60000);
+})();
+</script>
+```
+
+
 <section id="about" class="glance-section">
 <div class="glance-inner">
 
