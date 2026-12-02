@@ -17,7 +17,7 @@ Meet the team behind the second OIST Neuroscience Symposium.
 
 <div class="hero-event">
 <p class="event-logo">
-<img src="images/gajumaru_neuron_v1.1.png" alt="ONS 2026 logo">
+<img src="images/gajumaru_neuron_v1.2.png" alt="ONS 2026 logo">
 </p>
 </div>
 
