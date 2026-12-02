@@ -21,7 +21,9 @@ A student- and researcher-led initiative to build bridges between the diverse OI
 <a class="register-button" href="#program">
 SEE THE PROGRAM
 </a>
-<a class="secondary-button" href="#workshops">WORKSHOP SIGN-UP ↓</a>
+<a class="register-button register-button-outline" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener">
+WORKSHOP SIGN-UP ↗
+</a>
 </div>
 </div>
 

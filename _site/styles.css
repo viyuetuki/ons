@@ -223,6 +223,28 @@ body {
 }
 
 
+/* Quarto wraps the hero links in a <p>; let the links be the flex items
+   so the gap between the buttons applies */
+.hero-actions > p {
+  display: contents;
+}
+
+
+/* second hero button: same shape as REGISTER/PROGRAM, outlined */
+.register-button-outline {
+  background: rgba(255, 255, 255, 0.55);
+
+  color: var(--ons-red) !important;
+}
+
+
+.register-button-outline:hover {
+  background: var(--ons-red);
+
+  color: white !important;
+}
+
+
 .secondary-button {
   color: var(--ons-dark) !important;
 
