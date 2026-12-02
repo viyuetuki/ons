@@ -3,16 +3,18 @@ project:
 
 website:
   title: "OIST Neuroscience Symposium"
-  favicon: "images/gajumaru_neuron_v1.1.png"
+  favicon: "images/gajumaru_neuron_v1.2.png"
   description: "Annual symposium on neuroscience research at OIST"
   navbar:
     title: "ONS"
-    logo: "images/gajumaru_neuron_v1.1.png"
+    logo: "images/gajumaru_neuron_v1.2.png"
     left:
       - href: index.qmd
         text: Home
       - href: index.qmd#program
         text: Program
+      - href: index.qmd#workshops
+        text: Workshops
       #- href: about.qmd
       #  text: About
 

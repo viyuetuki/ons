@@ -1,2 +1,6 @@
 /.quarto/
 **/*.quarto_ipynb
+
+# raw assets dropped here for sorting; only the ones the site uses get copied into images/
+/_incoming/
+.DS_Store
