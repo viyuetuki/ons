@@ -300,6 +300,185 @@ body {
 
 
 /* ==========================================================
+   ORGANIZING COMMITTEE
+   ========================================================== */
+
+.committee-intro {
+  max-width: 620px;
+
+  margin-top: 2rem;
+
+  color: var(--ons-dark);
+
+  font-size: 1.1rem;
+
+  line-height: 1.7;
+}
+
+
+.committee-mark {
+  display: flex;
+
+  flex-direction: column;
+  justify-content: center;
+
+  min-height: 180px;
+
+  color: var(--ons-red);
+
+  font-family:
+    "Arial Narrow",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+
+  font-size: clamp(3.5rem, 7vw, 6rem);
+
+  font-weight: 900;
+
+  line-height: 0.82;
+
+  letter-spacing: 0.04em;
+}
+
+
+.committee-mark span:last-child {
+  color: var(--ons-tree-blue);
+}
+
+
+.committee-section {
+  width: 100vw;
+
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+
+  padding: 7rem 6vw;
+
+  background: white;
+}
+
+
+.committee-inner {
+  width: min(var(--content-width), 100%);
+
+  margin: auto;
+}
+
+
+.committee-section h1 {
+  margin: 0;
+
+  color: var(--ons-tree-blue);
+
+  font-family:
+    "Arial Narrow",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+
+  font-weight: 900;
+
+  letter-spacing: 0.04em;
+}
+
+
+.committee-photo {
+  width: 100%;
+
+  aspect-ratio: auto;
+
+  margin-top: 0;
+
+  overflow: hidden;
+
+  border: 2px solid var(--ons-dark);
+
+  box-shadow: 4px 4px 0 var(--ons-dark);
+}
+
+
+.committee-layout {
+  display: grid;
+
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.85fr);
+
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+
+  align-items: start;
+
+  margin-top: 2.5rem;
+}
+
+
+.committee-photo img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+
+.committee-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 1rem;
+
+  margin-top: 0;
+}
+
+
+.committee-member {
+  padding: 1.5rem;
+
+  border: 2px solid var(--ons-dark);
+  border-radius: 4px;
+
+  background: var(--ons-light-blue);
+
+  box-shadow: 4px 4px 0 var(--ons-dark);
+}
+
+
+.committee-member:nth-child(3n + 2) {
+  background: var(--ons-light-red);
+}
+
+
+.committee-member:nth-child(3n) {
+  background: var(--ons-lilac);
+}
+
+
+.committee-member h2 {
+  margin: 0;
+
+  font-size: 1.2rem;
+
+  line-height: 1.25;
+}
+
+
+.committee-member p {
+  margin: 0.55rem 0 0;
+
+  color: var(--ons-dark);
+
+  font-size: 0.9rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.04em;
+}
+
+
+/* ==========================================================
    4b. PROGRAM — ONS 2026
    ========================================================== */
 
@@ -2088,6 +2267,18 @@ body {
   }
 
 
+  .committee-layout {
+    grid-template-columns: 1fr;
+  }
+
+
+  .committee-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    margin-top: 2rem;
+  }
+
+
   /* Participant breakdown */
 
   .percentage-grid {
@@ -2521,6 +2712,11 @@ body {
 
   .hero-description {
     font-size: 1rem;
+  }
+
+
+  .committee-grid {
+    grid-template-columns: 1fr;
   }
 
 
