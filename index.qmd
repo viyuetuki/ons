@@ -653,54 +653,208 @@ People from every career stage and area of neuroscience were brought together to
 <h2>HANDS-ON <br><span class="join-title-event">WORKSHOPS</span></h2>
 
 <p class="join-intro">
-Four workshops run in parallel each afternoon. Registration is required.
+Four workshops run in parallel each afternoon, and registration is required.
+Tap a workshop to see what it covers and what to bring.
 </p>
 
-<ul class="workshop-grid">
+<!-- Workshop timetable + details. Descriptions: https://groups.oist.jp/neurosci-journal/workshops -->
+```{=html}
+<div class="ws-table" role="group" aria-label="Workshop timetable">
+<p class="ws-col-head ws-d1"><strong>DEC 7</strong> MONDAY</p>
+<p class="ws-col-head ws-d2"><strong>DEC 8</strong> TUESDAY</p>
+<button type="button" class="ws-bar ws-span" data-workshop="deeplabcut" aria-haspopup="dialog">
+<span class="ws-bar-tag">2-DAY WORKSHOP</span>
+<span class="ws-bar-title">Tracking Animal Behavior with DeepLabCut</span>
+<span class="ws-bar-meta">Aleksandra Gavrilova · Room C209</span>
+<span class="ws-bar-more">Details →</span>
+</button>
+<button type="button" class="ws-bar ws-span" data-workshop="quant-behavior" aria-haspopup="dialog">
+<span class="ws-bar-tag">2-DAY WORKSHOP</span>
+<span class="ws-bar-title">Quantitative behavior</span>
+<span class="ws-bar-meta">Gautam Sridhar · Room C700</span>
+<span class="ws-bar-more">Details →</span>
+</button>
+<button type="button" class="ws-bar ws-d1" data-workshop="speed-collab" aria-haspopup="dialog">
+<span class="ws-bar-tag">DEC 7</span>
+<span class="ws-bar-title">Speed Collaboration</span>
+<span class="ws-bar-meta">Kevin Max and Sergio Flores · Lab5 Atrium</span>
+<span class="ws-bar-more">Details →</span>
+</button>
+<button type="button" class="ws-bar ws-d2" data-workshop="fiber-photometry" aria-haspopup="dialog">
+<span class="ws-bar-tag">DEC 8</span>
+<span class="ws-bar-title">From Intensity to Lifetime: Fiber Photometry</span>
+<span class="ws-bar-meta">RWD Life Science Co., Ltd · Room B250</span>
+<span class="ws-bar-more">Details →</span>
+</button>
+<button type="button" class="ws-bar ws-d1" data-workshop="neuro-workflow" aria-haspopup="dialog">
+<span class="ws-bar-tag">DEC 7</span>
+<span class="ws-bar-title">Building &amp; Simulating Brain Models with AI Agents</span>
+<span class="ws-bar-meta">Carlos Gutierrez · Room B503</span>
+<span class="ws-bar-more">Details →</span>
+</button>
+<button type="button" class="ws-bar ws-d2" data-workshop="nest-astrocytes" aria-haspopup="dialog">
+<span class="ws-bar-tag">DEC 8</span>
+<span class="ws-bar-title">Simulating Astrocytes with NEST</span>
+<span class="ws-bar-meta">Prof. Marja-Leena Linne · Room B503</span>
+<span class="ws-bar-more">Details →</span>
+</button>
+</div>
 
-<li class="workshop-card">
-<span class="workshop-when">DEC 7 + DEC 8 · TWO PARTS</span>
-<strong>Tracking Animal Behavior with DeepLabCut</strong>
-<span class="workshop-lead">Aleksandra Gavrilova</span>
-<span class="workshop-room">Room C209</span>
-</li>
-
-<li class="workshop-card">
-<span class="workshop-when">DEC 7 + DEC 8 · TWO PARTS</span>
-<strong>Quantitative behavior</strong>
-<span class="workshop-lead">Gautam Sridhar</span>
-<span class="workshop-room">Room C700</span>
-</li>
-
-<li class="workshop-card">
-<span class="workshop-when">DEC 7</span>
-<strong>Speed Collaboration</strong>
-<span class="workshop-lead">Kevin Max and Sergio Flores</span>
-<span class="workshop-room">Lab5 Atrium</span>
-</li>
-
-<li class="workshop-card">
-<span class="workshop-when">DEC 7</span>
-<strong>Building &amp; Simulating Brain Models with AI Agents in Neuro-Workflow</strong>
-<span class="workshop-lead">Carlos Gutierrez</span>
-<span class="workshop-room">Room B503</span>
-</li>
-
-<li class="workshop-card">
-<span class="workshop-when">DEC 8</span>
-<strong>From Intensity to Lifetime: Practical Analysis and New Approaches in Fiber Photometry</strong>
-<span class="workshop-lead">RWD Life Science Co., Ltd</span>
-<span class="workshop-room">Room B250</span>
-</li>
-
-<li class="workshop-card">
-<span class="workshop-when">DEC 8</span>
-<strong>Simulating Astrocytes and Neuron–Astrocyte Interactions with NEST</strong>
-<span class="workshop-lead">Prof Marja-Leena Linne</span>
-<span class="workshop-room">Room B503</span>
-</li>
-
+<dialog class="poster-dialog ws-dialog" id="ws-deeplabcut" aria-labelledby="ws-deeplabcut-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DEC 7 + DEC 8 · 13:30–15:00 · ROOM C209</p>
+<p class="poster-dialog-title ws-dialog-title" id="ws-deeplabcut-title" role="heading" aria-level="3">Tracking Animal Behavior with DeepLabCut: Labeling to Analysis</p>
+<p class="ws-dialog-lead">Aleksandra Gavrilova</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p>This two-part workshop introduces DeepLabCut, an open-source tool for tracking animal posture and movement from video. The first session begins with a short lecture on how DeepLabCut works and what it can do for behavioral research. Participants will then learn to label behavioral videos and set up a model for training, using their own recordings or a sample dataset provided by Aleksandra. Model training runs overnight, so participants using the sample dataset can skip this step and start from pre-trained results. In the second session, participants will use the trained model to analyze the tracking data and extract meaningful behavioral measures.</p>
+<p class="ws-bring-title">WHAT TO BRING</p>
+<ul class="ws-bring">
+<li>A laptop with DeepLabCut installed beforehand.</li>
+<li>Participants bringing their own data should have a few short behavioral videos ready.</li>
+<li>Attendance at both sessions is recommended, since the second builds on the first.</li>
 </ul>
+</div>
+<div class="ws-dialog-foot">
+<a class="register-button" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener">REGISTER FOR A WORKSHOP ↗</a>
+</div>
+</dialog>
+
+<dialog class="poster-dialog ws-dialog" id="ws-quant-behavior" aria-labelledby="ws-quant-behavior-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DEC 7 + DEC 8 · 13:30–15:00 · ROOM C700</p>
+<p class="poster-dialog-title ws-dialog-title" id="ws-quant-behavior-title" role="heading" aria-level="3">Quantitative behavior: From tracking to behavioral states and variability</p>
+<p class="ws-dialog-lead">Gautam Sridhar</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p>This hands-on workshop builds on the theoretical talks by introducing practical approaches to quantifying behavior in single- and multi-animal experiments. Participants will explore tracking tools such as SLEAP and Idtracker and work through Python notebooks for quantitative behavioral analysis. We encourage participants to bring their own data and a small tracking or analysis problem to develop approaches and generate testable predictions for their research.</p>
+<p class="ws-bring-title">WHAT TO BRING</p>
+<ul class="ws-bring">
+<li>A laptop with Python installed</li>
+<li>Cluster access - if not available, pre-processed data will be provided</li>
+<li>Attendance at both sessions is recommended, since the second builds on the first.</li>
+</ul>
+</div>
+<div class="ws-dialog-foot">
+<a class="register-button" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener">REGISTER FOR A WORKSHOP ↗</a>
+</div>
+</dialog>
+
+<dialog class="poster-dialog ws-dialog" id="ws-speed-collab" aria-labelledby="ws-speed-collab-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DEC 7 · 13:30–15:00 · LAB5 ATRIUM</p>
+<p class="poster-dialog-title ws-dialog-title" id="ws-speed-collab-title" role="heading" aria-level="3">ONS speed-collaboration event</p>
+<p class="ws-dialog-lead">Kevin Max and Sergio Flores</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p>This workshop will let you find colleagues at OIST with similar research interests and facilitate collaboration. We will bring together people in neuroscience to discuss their aspirations, technical challenges, and skills through several communication games. You can walk out with helpful suggestions for your problems, and hopefully new collaborators.</p>
+<p class="ws-bring-title">WHAT TO BRING</p>
+<p class="ws-bring-none">Nothing — just come along.</p>
+</div>
+<div class="ws-dialog-foot">
+<a class="register-button" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener">REGISTER FOR A WORKSHOP ↗</a>
+</div>
+</dialog>
+
+<dialog class="poster-dialog ws-dialog" id="ws-neuro-workflow" aria-labelledby="ws-neuro-workflow-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DEC 7 · 13:30–15:00 · ROOM B503</p>
+<p class="poster-dialog-title ws-dialog-title" id="ws-neuro-workflow-title" role="heading" aria-level="3">Building and Simulating Brain Models with AI Agents in Neuro-Workflow</p>
+<p class="ws-dialog-lead">Carlos Gutierrez</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p>In this hands-on workshop, participants will build a brain circuit model (NEST simulator) or a mean-field model (The Virtual Brain) simply by conversing with the AI agents of the Neuro-Workflow platform. Models are assembled from reusable components, then simulated and analyzed within the same environment. Participants will also learn how to turn their own models or pipelines into components and workflows that AI agents can run, modify, and analyze. The session begins with a short introduction and live demonstration, followed by guided exercises.</p>
+<p class="ws-bring-title">WHAT TO BRING</p>
+<ul class="ws-bring">
+<li>A laptop - no software installation is needed, because Neuro-Workflow runs on a server and we will provide user accounts, example models, and step-by-step instructions.</li>
+<li>No prior knowledge is required. Basic familiarity with neuroscience, brain modeling, or Python is helpful but not necessary.</li>
+</ul>
+</div>
+<div class="ws-dialog-foot">
+<a class="register-button" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener">REGISTER FOR A WORKSHOP ↗</a>
+</div>
+</dialog>
+
+<dialog class="poster-dialog ws-dialog" id="ws-fiber-photometry" aria-labelledby="ws-fiber-photometry-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DEC 8 · 13:30–14:30 · ROOM B250</p>
+<p class="poster-dialog-title ws-dialog-title" id="ws-fiber-photometry-title" role="heading" aria-level="3">From Intensity to Lifetime: Practical Analysis and New Approaches in Fiber Photometry</p>
+<p class="ws-dialog-lead">RWD Life Science Co., Ltd</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p>Fiber photometry is a widely used technique in neuroscience for monitoring neural activity and molecular dynamics in freely behaving animals. However, extracting reliable biological information from fluorescence signals remains challenging.</p>
+<p>This workshop introduces the fundamental principles, common challenges, and practical approaches to conventional intensity-based fiber photometry data analysis, followed by an introduction to fluorescence lifetime fiber photometry as an emerging approach for improving signal robustness and biological interpretation.</p>
+<p>Through a combination of scientific background, application examples, and hands-on software exercises, participants will gain practical experience in analyzing both types of recordings and explore the potential of fluorescence lifetime measurements for neuroscience research.</p>
+</div>
+<div class="ws-dialog-foot">
+<a class="register-button" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener">REGISTER FOR A WORKSHOP ↗</a>
+</div>
+</dialog>
+
+<dialog class="poster-dialog ws-dialog" id="ws-nest-astrocytes" aria-labelledby="ws-nest-astrocytes-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DEC 8 · 13:30–14:30 · ROOM B503</p>
+<p class="poster-dialog-title ws-dialog-title" id="ws-nest-astrocytes-title" role="heading" aria-level="3">Simulating Astrocytes and Neuron–Astrocyte Interactions with NEST</p>
+<p class="ws-dialog-lead">Prof. Marja-Leena Linne</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p>This tutorial will introduce computational modeling of astrocytes and neuron–astrocyte interactions using the NEST simulator. Designed for biologists and neuroscientists, the session will demonstrate how biological mechanisms of astrocyte signaling can be incorporated into neuronal network simulations.</p>
+<p>The tutorial consists of four progressively more complex examples:</p>
+<ol class="ws-steps">
+<li><strong>Single Astrocyte Simulation</strong> Modeling intracellular IP₃-dependent Ca²⁺ dynamics and exploring how model parameters influence astrocytic signaling.</li>
+<li><strong>Neuron–Astrocyte Interaction</strong> Simulating a tripartite interaction between two neurons and an astrocyte, demonstrating how neuronal activity triggers astrocytic Ca²⁺ signaling and how astrocytes can influence postsynaptic neuronal activity.</li>
+<li><strong>Small Neuron–Astrocyte Network</strong> Extending these interactions to a local network of neurons and astrocytes, illustrating how connectivity determines neuron–astrocyte communication and collective activity.</li>
+<li><strong>Random Balanced Neuron–Astrocyte Network (Brunel-type Network)</strong> Introducing larger networks of excitatory and inhibitory neurons interacting with astrocytes, and demonstrating how astrocytic signaling can influence neuronal excitability and population activity.</li>
+</ol>
+<p>Throughout the tutorial, the emphasis will be on the biological interpretation of the simulations and how these models can be used to investigate the functional roles of astrocytes in neural circuits.</p>
+<p><a href="https://nest-simulator.readthedocs.io/en/stable/auto_examples/astrocytes/index.html" target="_blank" rel="noopener">Online tutorials ↗</a></p>
+<p class="ws-bring-title">WHAT TO BRING</p>
+<ul class="ws-bring">
+<li>A laptop with NEST installed, or access to the cluster</li>
+</ul>
+</div>
+<div class="ws-dialog-foot">
+<a class="register-button" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener">REGISTER FOR A WORKSHOP ↗</a>
+</div>
+</dialog>
+
+<script>
+(function () {
+  /* Workshop details pop-up: each timetable bar opens its dialog */
+  document.querySelectorAll('.ws-bar').forEach(function (bar) {
+    bar.addEventListener('click', function () {
+      var dialog = document.getElementById('ws-' + bar.getAttribute('data-workshop'));
+      if (!dialog) return;
+      if (typeof dialog.showModal === 'function') { dialog.showModal(); } else { dialog.setAttribute('open', ''); }
+      var body = dialog.querySelector('.ws-dialog-body');
+      if (body) body.scrollTop = 0;
+    });
+  });
+  document.querySelectorAll('.ws-dialog').forEach(function (dialog) {
+    dialog.querySelector('.poster-close').addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  });
+})();
+</script>
+```
 
 </div>
 
