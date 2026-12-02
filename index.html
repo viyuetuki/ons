@@ -36,7 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./images/gajumaru_neuron_v1.1.png" rel="icon" type="image/png">
+<link href="./images/gajumaru_neuron_v1.2.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -88,8 +88,8 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./images/gajumaru_neuron_v1.1.png" alt="" class="navbar-logo light-content">
-    <img src="./images/gajumaru_neuron_v1.1.png" alt="" class="navbar-logo dark-content">
+    <img src="./images/gajumaru_neuron_v1.2.png" alt="" class="navbar-logo light-content">
+    <img src="./images/gajumaru_neuron_v1.2.png" alt="" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">ONS</span>
@@ -107,6 +107,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./index.html#program"> 
 <span class="menu-text">Program</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#workshops"> 
+<span class="menu-text">Workshops</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -140,15 +144,15 @@ A space to share, connect, and discover
 A student- and researcher-led initiative to build bridges between the diverse OIST neuroscience community.
 </p>
 <div class="hero-actions">
-<p><a class="register-button" href="#registration"> REGISTER NOW </a> <a class="secondary-button" href="#about">LEARN MORE ↓</a></p>
+<p><a class="register-button" href="#program"> SEE THE PROGRAM </a> <a class="secondary-button" href="#workshops">WORKSHOP SIGN-UP ↓</a></p>
 </div>
 </div>
 <div class="hero-event">
 <p class="event-logo">
-<img src="images/gajumaru_neuron_v1.1.png" alt="ONS 2026 logo">
+<img src="images/gajumaru_neuron_v1.2.png" alt="ONS 2026 logo">
 </p>
 <p class="event-label">
-SAVE THE DATE
+SEE YOU THERE
 </p>
 <p class="event-date">
 <span>DEC</span> <span>7–8</span> <span>2026</span>
@@ -160,10 +164,26 @@ OIST<br> Okinawa, Japan
 </div>
 </section>
 <!-- =========================================
+     SPONSORS — logos are used exactly as supplied (no recolouring/cropping)
+     ========================================= -->
+<section class="sponsor-band" aria-labelledby="sponsor-label">
+<div class="sponsor-inner">
+<p id="sponsor-label" class="sponsor-label">ONS 2026 IS SUPPORTED BY</p>
+<ul class="sponsor-logos">
+<li class="sponsor-orc"><img src="images/sponsors/orc.png" alt="OIST Researcher Community (ORC)"></li>
+<li class="sponsor-jpeaks"><img src="images/sponsors/j-peaks.jpg" alt="J-PEAKS"></li>
+<li class="sponsor-oistinno"><img src="images/sponsors/oist-innovation.svg" alt="OIST Innovation"></li>
+<li class="sponsor-abcam"><img src="images/sponsors/abcam.png" alt="Abcam"></li>
+<li class="sponsor-rwd"><img src="images/sponsors/rwd.png" alt="RWD Life Science"></li>
+</ul>
+</div>
+</section>
+<!-- =========================================
      PROGRAM — ONS 2026
-     Source: Figma "ONS-2026" › "Program v2 - summary"
-     Each slot: data-type (talk | invited | workshop | break | ceremony),
-     data-start / data-end (HH:MM, OIST local time), --dur = minutes.
+     Source: Figma "ONS-2026" › "Program v3 - DAY 1/2" and "Program Posters - DAY 1/2"
+     Each slot: data-type (talk | partner | invited | workshop | break | ceremony),
+     data-start / data-end (HH:MM, OIST local time).
+     Poster chips (data-poster="d1-07") open that day's poster list at that poster.
      ========================================= -->
 <section id="program" class="program-section">
 <div class="program-inner">
@@ -173,7 +193,7 @@ OIST<br> Okinawa, Japan
 <p class="section-eyebrow">DECEMBER 7–8 · OIST</p>
 <h2 class="anchored">THE <span>PROGRAM</span></h2>
 <p class="program-intro">
-Two days of short talks, workshops, invited speakers and posters.
+Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</strong>.
 <span class="program-countdown" data-countdown="" hidden=""></span>
 </p>
 </div>
@@ -181,8 +201,9 @@ Two days of short talks, workshops, invited speakers and posters.
 <div class="program-legend" role="group" aria-label="Highlight a session type">
 <button type="button" class="legend-chip" data-filter="talk" aria-pressed="false"><i></i>Short talks</button>
 <button type="button" class="legend-chip" data-filter="workshop" aria-pressed="false"><i></i>Workshops</button>
-<button type="button" class="legend-chip" data-filter="invited" aria-pressed="false"><i></i>Invited speaker</button>
-<button type="button" class="legend-chip" data-filter="break" aria-pressed="false"><i></i>Breaks &amp; posters</button>
+<button type="button" class="legend-chip" data-filter="invited" aria-pressed="false"><i></i>Invited speakers</button>
+<button type="button" class="legend-chip" data-filter="partner" aria-pressed="false"><i></i>Sponsor talks</button>
+<button type="button" class="legend-chip" data-filter="break" aria-pressed="false"><i></i>Posters &amp; breaks</button>
 </div>
 </div>
 
@@ -205,62 +226,89 @@ Two days of short talks, workshops, invited speakers and posters.
 </header>
 
 <ol class="timeline">
-<li class="slot" data-type="ceremony" data-start="09:00" data-end="09:20" style="--dur:20">
+<li class="slot" data-type="ceremony" data-start="09:00" data-end="09:20">
 <time class="slot-time">09:00</time>
 <div class="slot-card">
-<span class="slot-title">Welcome from the Area Chair for Life Sciences</span>
-<span class="slot-meta">09:00–09:20</span>
+<span class="slot-title">Welcome from the Area Chair for Life Sciences, Prof Tom Bourguignon</span>
 </div>
 </li>
-<li class="slot" data-type="talk" data-start="09:20" data-end="10:40" style="--dur:80">
+<li class="slot" data-type="talk" data-start="09:20" data-end="10:40">
 <time class="slot-time">09:20</time>
 <div class="slot-card">
-<span class="slot-kind">SESSION 1</span>
-<span class="slot-title">Short Talks</span>
-<span class="slot-meta">09:20–10:40 · 80 min</span>
+<span class="slot-kind">SHORT TALKS · SESSION 1</span>
+<span class="slot-meta">09:20–10:40 · Room B250</span>
+<ol class="talk-list">
+<li><time>09:20</time><div><span class="talk-speaker">Jeff Wickens</span><span class="talk-title">Striatal acetylcholine dynamics in behavioral flexibility mechanisms</span></div></li>
+<li><time>09:40</time><div><span class="talk-speaker">Theodore Jerome Tinker</span><span class="talk-title">Curiosity-Driven Self-Exploration with RL, the FEP, and AIF</span></div></li>
+<li><time>10:00</time><div><span class="talk-speaker">Katsuhiko Miyazaki</span><span class="talk-title">Elucidation of the mechanism of serotonin over goal-directed behavior</span></div></li>
+<li><time>10:20</time><div><span class="talk-speaker">Dmitriy Sakharuk</span> <button type="button" class="poster-chip" data-poster="d1-23" aria-label="See poster 23">Poster 23</button><span class="talk-title">From Images to Interpretation: A QC-Driven Pipeline for Miniscope Calcium Imaging</span></div></li>
+</ol>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="10:40" data-end="11:00" style="--dur:20">
+<li class="slot" data-type="break" data-start="10:40" data-end="11:00">
 <time class="slot-time">10:40</time>
 <div class="slot-card">
 <span class="slot-title">Coffee break</span>
 </div>
 </li>
-<li class="slot" data-type="talk" data-start="11:00" data-end="12:30" style="--dur:90">
+<li class="slot" data-type="talk" data-start="11:00" data-end="12:20">
 <time class="slot-time">11:00</time>
 <div class="slot-card">
-<span class="slot-kind">SESSION 2</span>
-<span class="slot-title">Short Talks</span>
-<span class="slot-meta">11:00–12:30 · 90 min</span>
+<span class="slot-kind">SHORT TALKS · SESSION 2</span>
+<span class="slot-meta">11:00–12:20 · Room B250</span>
+<ol class="talk-list">
+<li><time>11:00</time><div><span class="talk-speaker">Yutaka Yoshida</span><span class="talk-title">Neural circuit mechanisms underlying infant cries</span></div></li>
+<li><time>11:20</time><div><span class="talk-speaker">Gautam Sridhar</span><span class="talk-title">Unraveling phenotypic variation in multiscale behavioral dynamics</span></div></li>
+<li><time>11:40</time><div><span class="talk-speaker">Mst Ruksana Yesmin</span> <button type="button" class="poster-chip" data-poster="d1-07" aria-label="See poster 07">Poster 07</button><span class="talk-title">Locus coeruleus activity and bio-physiological dynamics during social interaction alter based on individual relationship</span></div></li>
+<li><time>12:00</time><div><span class="talk-speaker">Yang Shen</span><span class="talk-title">Reading Spike Timing Through Silence: Neural Dynamics in Sparse Spike Trains</span></div></li>
+</ol>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="12:30" data-end="13:30" style="--dur:60">
-<time class="slot-time">12:30</time>
+<li class="slot" data-type="partner" data-start="12:20" data-end="12:45">
+<time class="slot-time">12:20</time>
+<div class="slot-card">
+<span class="slot-kind">SPONSOR TALK</span>
+<span class="slot-meta">12:20–12:45</span>
+<ol class="talk-list">
+<li><div><span class="talk-speaker">Meg Storan from Abcam</span><span class="talk-title">Beyond the Antibody: Integrated Research Solutions for Neuroscience Discovery</span></div></li>
+</ol>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="12:45" data-end="13:30">
+<time class="slot-time">12:45</time>
 <div class="slot-card">
 <span class="slot-title">Lunch</span>
-<span class="slot-meta">12:30–13:30</span>
 </div>
 </li>
-<li class="slot" data-type="workshop" data-start="13:30" data-end="15:00" style="--dur:90">
+<li class="slot" data-type="workshop" data-start="13:30" data-end="15:00">
 <time class="slot-time">13:30</time>
 <div class="slot-card">
-<span class="slot-kind">HANDS-ON</span>
-<span class="slot-title">Workshops</span>
-<span class="slot-meta">13:30–15:00 · 90 min</span>
+<span class="slot-kind">WORKSHOPS · IN PARALLEL</span>
+<span class="slot-meta">13:30–15:00 · registration required</span>
+<ul class="talk-list workshop-list">
+<li><span class="talk-room">Lab5 Atrium</span><div><span class="talk-speaker">Speed Collaboration</span><span class="talk-title">Kevin Max and Sergio Flores</span></div></li>
+<li><span class="talk-room">Room C209</span><div><span class="talk-speaker">Tracking Animal Behavior with DeepLabCut - Day 1</span><span class="talk-title">Aleksandra Gavrilova</span></div></li>
+<li><span class="talk-room">Room C700</span><div><span class="talk-speaker">Quantitative behavior - Day 1</span><span class="talk-title">Gautam Sridhar</span></div></li>
+<li><span class="talk-room">Room B503</span><div><span class="talk-speaker">Building &amp; Simulating Brain Models with AI Agents in Neuro-Workflow</span><span class="talk-title">Carlos Gutierrez</span></div></li>
+</ul>
+<a class="slot-link" href="#workshops">Register for a workshop ↓</a>
 </div>
 </li>
-<li class="slot" data-type="invited" data-start="15:00" data-end="16:00" style="--dur:60">
+<li class="slot" data-type="invited" data-start="15:00" data-end="16:00">
 <time class="slot-time">15:00</time>
 <div class="slot-card">
-<span class="slot-title">Invited Speaker</span>
-<span class="slot-meta">15:00–16:00 · 60 min</span>
+<span class="slot-kind">INVITED SPEAKER</span>
+<span class="slot-title">From Cellular Signaling to Brain Function: Understanding Neuron–Astrocyte Interactions</span>
+<span class="slot-speaker">Prof. Marja-Leena Linne, Tampere University</span>
+<span class="slot-meta">15:00–16:00</span>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="16:00" data-end="17:30" style="--dur:90">
+<li class="slot" data-type="break" data-start="16:00" data-end="17:30">
 <time class="slot-time">16:00</time>
 <div class="slot-card">
-<span class="slot-title">Poster session &amp; coffee break</span>
-<span class="slot-meta">16:00–17:30</span>
+<span class="slot-title">Poster session &amp; coffee break with pizza</span>
+<span class="slot-meta">16:00–17:30 · Lab5 Level D Atrium</span>
+<button type="button" class="slot-link poster-open" data-poster-day="d1">Browse the 20 posters →</button>
 </div>
 </li>
 </ol>
@@ -275,74 +323,97 @@ Two days of short talks, workshops, invited speakers and posters.
 </header>
 
 <ol class="timeline">
-<li class="slot" data-type="break" data-start="09:00" data-end="09:20" style="--dur:20">
+<li class="slot" data-type="ceremony" data-start="09:00" data-end="09:20">
 <time class="slot-time">09:00</time>
 <div class="slot-card">
-<span class="slot-title">Check-in</span>
+<span class="slot-title">Check-in, and brief introduction to RWD and neuroscience solutions</span>
 </div>
 </li>
-<li class="slot" data-type="talk" data-start="09:20" data-end="10:40" style="--dur:80">
+<li class="slot" data-type="talk" data-start="09:20" data-end="10:40">
 <time class="slot-time">09:20</time>
 <div class="slot-card">
-<span class="slot-kind">SESSION 3</span>
-<span class="slot-title">Short Talks</span>
-<span class="slot-meta">09:20–10:40 · 80 min</span>
+<span class="slot-kind">SHORT TALKS · SESSION 3</span>
+<span class="slot-meta">09:20–10:40 · Room B250</span>
+<ol class="talk-list">
+<li><time>09:20</time><div><span class="talk-speaker">Olivier Fernandez</span> <button type="button" class="poster-chip" data-poster="d2-04" aria-label="See poster 04">Poster 04</button><span class="talk-title">Sensorimotor coordination in the squid Sepioteuthis lessoniana</span></div></li>
+<li><time>09:40</time><div><span class="talk-speaker">Kazuma Takada</span><span class="talk-title">Roles of the Sense of Agency: From Self–Other Distinction to Motor Performance</span></div></li>
+<li><time>10:00</time><div><span class="talk-speaker">Tara Turkki</span><span class="talk-title">Motor experience and plasticity in the mouse inferior olive</span></div></li>
+<li><time>10:20</time><div><span class="talk-speaker">Merit Kruse</span> <button type="button" class="poster-chip" data-poster="d2-08" aria-label="See poster 08">Poster 08</button><span class="talk-title">Cerebellar mechanisms for cross-modal generalization of learning</span></div></li>
+</ol>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="10:40" data-end="11:00" style="--dur:20">
+<li class="slot" data-type="break" data-start="10:40" data-end="11:00">
 <time class="slot-time">10:40</time>
 <div class="slot-card">
 <span class="slot-title">Coffee break</span>
 </div>
 </li>
-<li class="slot" data-type="talk" data-start="11:00" data-end="12:30" style="--dur:90">
+<li class="slot" data-type="talk" data-start="11:00" data-end="12:20">
 <time class="slot-time">11:00</time>
 <div class="slot-card">
-<span class="slot-kind">SESSION 4</span>
-<span class="slot-title">Short Talks</span>
-<span class="slot-meta">11:00–12:30 · 90 min</span>
+<span class="slot-kind">SHORT TALKS · SESSION 4</span>
+<span class="slot-meta">11:00–12:20 · Room B250</span>
+<ol class="talk-list">
+<li><time>11:00</time><div><span class="talk-speaker">Lada Dolezalova</span> <button type="button" class="poster-chip" data-poster="d2-14" aria-label="See poster 14">Poster 14</button><span class="talk-title">The ever-growing brains of cephalopods</span></div></li>
+<li><time>11:20</time><div><span class="talk-speaker">Christopher Earl</span> <button type="button" class="poster-chip" data-poster="d2-18" aria-label="See poster 18">Poster 18</button><span class="talk-title">STEPS: Modeling Biochemical and Vesicles Systems in Realistic Neuronal Geometry</span></div></li>
+<li><time>11:40</time><div><span class="talk-speaker">Xiangchun Ju</span><span class="talk-title">Behavioral Effect of a Modern Human-Specific Amino Acid Change in SLITRK1</span></div></li>
+<li><time>12:00</time><div><span class="talk-speaker">Luis Carretero Rodriguez</span> <button type="button" class="poster-chip" data-poster="d2-02" aria-label="See poster 02">Poster 02</button><span class="talk-title">Mecp2 loss-of-function induces hypertrophy in a population of Dm glutamatergic neurons causing increased fear and anxiety behaviors</span></div></li>
+</ol>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="12:30" data-end="13:30" style="--dur:60">
-<time class="slot-time">12:30</time>
+<li class="slot" data-type="partner" data-start="12:20" data-end="12:45">
+<time class="slot-time">12:20</time>
+<div class="slot-card">
+<span class="slot-kind">SPONSOR TALKS</span>
+<span class="slot-meta">12:20–12:45</span>
+<ol class="talk-list">
+<li><div><span class="talk-speaker">Larisa Sheloukhova</span><span class="talk-title">Introduction to OIST Innovation POC Program</span></div></li>
+<li><div><span class="talk-speaker">Anna Chang</span><span class="talk-title">A novel synthesized peptide, PHDP5, as a potential treatment for Alzheimer’s Disease</span></div></li>
+</ol>
+</div>
+</li>
+<li class="slot" data-type="break" data-start="12:45" data-end="13:30">
+<time class="slot-time">12:45</time>
 <div class="slot-card">
 <span class="slot-title">Lunch</span>
-<span class="slot-meta">12:30–13:30</span>
 </div>
 </li>
-<li class="slot" data-type="workshop" data-start="13:30" data-end="15:00" style="--dur:90">
+<li class="slot" data-type="workshop" data-start="13:30" data-end="15:00">
 <time class="slot-time">13:30</time>
 <div class="slot-card">
-<span class="slot-kind">HANDS-ON</span>
-<span class="slot-title">Workshops</span>
-<span class="slot-meta">13:30–15:00 · 90 min</span>
+<span class="slot-kind">WORKSHOPS · IN PARALLEL</span>
+<span class="slot-meta">13:30–15:00 · registration required</span>
+<ul class="talk-list workshop-list">
+<li><span class="talk-room">Room B250</span><div><span class="talk-speaker">From Intensity to Lifetime: Practical Analysis and New Approaches in Fiber Photometry</span><span class="talk-title">RWD Life Science Co., Ltd</span></div></li>
+<li><span class="talk-room">Room C209</span><div><span class="talk-speaker">Tracking Animal Behavior with DeepLabCut - Day 2</span><span class="talk-title">Aleksandra Gavrilova</span></div></li>
+<li><span class="talk-room">Room C700</span><div><span class="talk-speaker">Quantitative behavior - Day 2</span><span class="talk-title">Gautam Sridhar</span></div></li>
+<li><span class="talk-room">Room B503</span><div><span class="talk-speaker">Simulating Astrocytes and Neuron–Astrocyte Interactions with NEST</span><span class="talk-title">Prof Marja-Leena Linne</span></div></li>
+</ul>
+<a class="slot-link" href="#workshops">Register for a workshop ↓</a>
 </div>
 </li>
-<li class="slot" data-type="invited" data-start="15:00" data-end="16:00" style="--dur:60">
+<li class="slot" data-type="invited" data-start="15:00" data-end="16:00">
 <time class="slot-time">15:00</time>
 <div class="slot-card">
-<span class="slot-title">Invited Speaker</span>
-<span class="slot-meta">15:00–16:00 · 60 min</span>
+<span class="slot-kind">INVITED SPEAKER</span>
+<span class="slot-title">Is My “Red” Your “Red”? Comparing the Structure of Experience with the Structure of Neural Activity across Species</span>
+<span class="slot-speaker">Prof. Nao Tsuchiya, Monash University</span>
+<span class="slot-meta">15:00–16:00</span>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="16:00" data-end="17:30" style="--dur:90">
+<li class="slot" data-type="break" data-start="16:00" data-end="17:30">
 <time class="slot-time">16:00</time>
 <div class="slot-card">
 <span class="slot-title">Poster session &amp; coffee break</span>
-<span class="slot-meta">16:00–17:30</span>
+<span class="slot-meta">16:00–17:30 · Lab5 Level D Atrium</span>
+<button type="button" class="slot-link poster-open" data-poster-day="d2">Browse the 19 posters →</button>
 </div>
 </li>
-<li class="slot" data-type="ceremony" data-start="17:30" data-end="23:59" style="--dur:40">
+<li class="slot" data-type="ceremony" data-start="17:30" data-end="23:59">
 <time class="slot-time">17:30</time>
 <div class="slot-card">
-<span class="slot-title">Closing remarks &amp; awards</span>
-</div>
-</li>
-<li class="slot" data-type="ceremony" style="--dur:40">
-<time class="slot-time">then</time>
-<div class="slot-card">
-<span class="slot-title">Social gathering</span>
-<span class="slot-meta">Right after the closing session</span>
+<span class="slot-title">Closing remarks, awards &amp; social gathering with pizza and tacos</span>
+<span class="slot-meta">From 17:30 · Lab5 Level D Atrium</span>
 </div>
 </li>
 </ol>
@@ -352,6 +423,69 @@ Two days of short talks, workshops, invited speakers and posters.
 
 </div>
 </section>
+
+<dialog class="poster-dialog" id="posters-d1" aria-labelledby="posters-d1-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DAY 01 · DEC 7 · 16:00–17:30 · LAB5 LEVEL D ATRIUM</p>
+<p class="poster-dialog-title" id="posters-d1-title" role="heading" aria-level="3">Posters</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<ol class="poster-list">
+<li id="poster-d1-01"><span class="poster-num">01</span><div><span class="poster-name">Aleksandra Denisova</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-03"><span class="poster-num">03</span><div><span class="poster-name">Arvinda Panthee</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-05"><span class="poster-num">05</span><div><span class="poster-name">Joanna Agnieszka Komorowska-Müller</span><span class="poster-title">Early song learning experiences regulate developmental dynamics of the auditory to motor circuit in zebra finches</span></div></li>
+<li id="poster-d1-07"><span class="poster-num">07</span><div><span class="poster-name">Mst Ruksana Yesmin</span><span class="poster-title">Locus coeruleus activity and bio-physiological dynamics during social interaction alter based on individual relationship</span></div></li>
+<li id="poster-d1-09"><span class="poster-num">09</span><div><span class="poster-name">Tom Froese, Julia Zasada, and Ani Grigoryan</span><span class="poster-title">Shared awareness without increased inter-brain coupling</span></div></li>
+<li id="poster-d1-11"><span class="poster-num">11</span><div><span class="poster-name">Sourjya Baibhabee Nath</span><span class="poster-title">Targeting morphologically distinct subpopulations of olfactory output neurons constrained by molecular types and projection targets</span></div></li>
+<li id="poster-d1-13"><span class="poster-num">13</span><div><span class="poster-name">Ann Huang</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-15"><span class="poster-num">15</span><div><span class="poster-name">Kento Kudeken</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-17"><span class="poster-num">17</span><div><span class="poster-name">Juan Sebastian Velez Rojas</span><span class="poster-title">Pred-VIB: Diverse Latent Geometries for Predictive Learning.</span></div></li>
+<li id="poster-d1-19"><span class="poster-num">19</span><div><span class="poster-name">Kevin Max</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-21"><span class="poster-num">21</span><div><span class="poster-name">Seann Wang</span><span class="poster-title">Beyond Neural Encoding: Evaluating Predictive-State Organization in Biological and Artificial Speech Systems</span></div></li>
+<li id="poster-d1-23"><span class="poster-num">23</span><div><span class="poster-name">Dmitriy Sakharuk</span><span class="poster-title">From Images to Interpretation: A QC-Driven Pipeline for Miniscope Calcium Imaging</span></div></li>
+<li id="poster-d1-25"><span class="poster-num">25</span><div><span class="poster-name">Amy Yong</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-27"><span class="poster-num">27</span><div><span class="poster-name">Kiyoto Kurima</span><span class="poster-title">Small scale In-House production of Adeno-Associated virus</span></div></li>
+<li id="poster-d1-29"><span class="poster-num">29</span><div><span class="poster-name">Oshineye Oluwabusola Rita</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-31"><span class="poster-num">31</span><div><span class="poster-name">Toru Takahata</span><span class="poster-title">Distinct cortico-basal ganglia loop network between the pregenual and subgenual anterior cingulate cortex in the rhesus macaques.</span></div></li>
+<li id="poster-d1-33"><span class="poster-num">33</span><div><span class="poster-name">Daniel Müller-Komorowska</span><span class="poster-title">Phase-Amplitude Coupling in the Seizure Onset Zone of Epilepsy Patients</span></div></li>
+<li id="poster-d1-35"><span class="poster-num">35</span><div><span class="poster-name">Dmitrii Shipkov</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-37"><span class="poster-num">37</span><div><span class="poster-name">Tomoyuki Mano</span><span class="poster-title">Hierarchical processing and polarization encoding in the cephalopod visual system</span></div></li>
+<li id="poster-d1-39"><span class="poster-num">39</span><div><span class="poster-name">Milan Rybar</span><span class="poster-title">Entropy dynamics differentiate deliberate and arbitrary decisions in EEG</span></div></li>
+</ol>
+</dialog>
+
+<dialog class="poster-dialog" id="posters-d2" aria-labelledby="posters-d2-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DAY 02 · DEC 8 · 16:00–17:30 · LAB5 LEVEL D ATRIUM</p>
+<p class="poster-dialog-title" id="posters-d2-title" role="heading" aria-level="3">Posters</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<ol class="poster-list">
+<li id="poster-d2-02"><span class="poster-num">02</span><div><span class="poster-name">Luis Carretero</span><span class="poster-title">Mecp2 loss-of-function induces hypertrophy in a population of Dm glutamatergic neurons causing increased fear and anxiety behaviors.</span></div></li>
+<li id="poster-d2-04"><span class="poster-num">04</span><div><span class="poster-name">Olivier Fernandez</span><span class="poster-title">Sensorimotor coordination in Sepioteuthis lessoniana</span></div></li>
+<li id="poster-d2-06"><span class="poster-num">06</span><div><span class="poster-name">Taisuke Higuchi</span><span class="poster-title">Longitudinal Two-photon Imaging of Glial Cells in vivo</span></div></li>
+<li id="poster-d2-08"><span class="poster-num">08</span><div><span class="poster-name">Merit Kruse</span><span class="poster-title">Mechanisms of cross-modal transfer for cerebellar associative learning.</span></div></li>
+<li id="poster-d2-10"><span class="poster-num">10</span><div><span class="poster-name">Irina Korshok</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d2-12"><span class="poster-num">12</span><div><span class="poster-name">Christopher Roome</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d2-14"><span class="poster-num">14</span><div><span class="poster-name">Lada Dolezalova</span><span class="poster-title">Postembryonic Brain Development in Cephalopods</span></div></li>
+<li id="poster-d2-16"><span class="poster-num">16</span><div><span class="poster-name">David Pere Tomas Cuesta</span><span class="poster-title">Predictive Variational Filters</span></div></li>
+<li id="poster-d2-18"><span class="poster-num">18</span><div><span class="poster-name">Christopher Earl</span><span class="poster-title">Molecular-Scale Modeling of Neuron Behaviors in Realistic 3D Morphologies with STEPS</span></div></li>
+<li id="poster-d2-20"><span class="poster-num">20</span><div><span class="poster-name">Henrique Oyama</span><span class="poster-title">A Predictive Coding Framework for Autonomous Transitions Between Focused Attention and Mind-Wandering Using a Humanoid Robot</span></div></li>
+<li id="poster-d2-22"><span class="poster-num">22</span><div><span class="poster-name">Mohammad Taha Fakharian</span><span class="poster-title">Short-Term Synaptic Plasticity Reshapes Correlated Memory Representations in RNNs</span></div></li>
+<li id="poster-d2-24"><span class="poster-num">24</span><div><span class="poster-name">Pin-Ju Chou</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d2-26"><span class="poster-num">26</span><div><span class="poster-name">Takahito Fujimori</span><span class="poster-title">Primitive Representation by a Low-Dimensional Deterministic Bias on Predictive-Coding-Inspired Variational RNN</span></div></li>
+<li id="poster-d2-28"><span class="poster-num">28</span><div><span class="poster-name">Maximilian Ken Kracht</span><span class="poster-title">The role of astrocytic NMDARs regulating hippocampal circuitry</span></div></li>
+<li id="poster-d2-30"><span class="poster-num">30</span><div><span class="poster-name">Vitória Yumi Uetuki Nicoleti</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d2-32"><span class="poster-num">32</span><div><span class="poster-name">Miguel Sanchez Valpuesta</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d2-34"><span class="poster-num">34</span><div><span class="poster-name">Sigita Augustinaite</span><span class="poster-title">Two-photon imaging of behavioral state-dependent sensory processing – Collaborative opportunities for theorists and mathematicians</span></div></li>
+<li id="poster-d2-36"><span class="poster-num">36</span><div><span class="poster-name">Yukako Yamane</span><span class="poster-title">Predictive and reactive ECoG activity in freely moving marmosets</span></div></li>
+<li id="poster-d2-38"><span class="poster-num">38</span><div><span class="poster-name">Marcelo Steven Guzman Vallejos</span><span class="poster-title">Impact of Astrocyte–Neuron Interactions on Glutamate Dynamics and Behavioral Timescale Synaptic Plasticity</span></div></li>
+</ol>
+</dialog>
 
 <script>
 (function () {
@@ -454,6 +588,38 @@ Two days of short talks, workshops, invited speakers and posters.
 
   update();
   setInterval(update, 60000);
+
+  /* ---------- Poster lists (pop-up) ---------- */
+  function openPosters(day, number) {
+    var dialog = document.getElementById('posters-' + day);
+    if (!dialog) return;
+    dialog.querySelectorAll('.is-target').forEach(function (li) { li.classList.remove('is-target'); });
+    if (typeof dialog.showModal === 'function') { dialog.showModal(); } else { dialog.setAttribute('open', ''); }
+    var target = number ? document.getElementById('poster-' + day + '-' + number) : null;
+    if (target) {
+      target.classList.add('is-target');
+      target.scrollIntoView({ block: 'center' });
+    } else {
+      dialog.querySelector('.poster-list').scrollTop = 0;
+    }
+  }
+
+  section.addEventListener('click', function (e) {
+    var chip = e.target.closest('.poster-chip');
+    var open = e.target.closest('.poster-open');
+    if (chip) {
+      var parts = chip.getAttribute('data-poster').split('-');
+      openPosters(parts[0], parts[1]);
+    } else if (open) {
+      openPosters(open.getAttribute('data-poster-day'));
+    }
+  });
+
+  document.querySelectorAll('.poster-dialog').forEach(function (dialog) {
+    dialog.querySelector('.poster-close').addEventListener('click', function () { dialog.close(); });
+    /* click on the dimmed backdrop closes it */
+    dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  });
 })();
 </script>
 <section id="about" class="glance-section">
@@ -530,55 +696,56 @@ People from every career stage and area of neuroscience were brought together to
 </div>
 </section>
 <!-- =========================================
-     JOIN US — ONS 2026
+     WORKSHOPS — ONS 2026 (registration for participants)
      ========================================= -->
-<section class="join-section">
+<section id="workshops" class="join-section">
 <div class="join-inner">
 <div class="join-content">
 <p class="join-eyebrow">
-DECEMBER 7–8 · OIST
+DECEMBER 7–8 · 13:30–15:00
 </p>
 <h2 class="anchored">
-JOIN US AT <br><span class="join-title-event">ONS 2026</span>
+HANDS-ON <br><span class="join-title-event">WORKSHOPS</span>
 </h2>
 <p class="join-intro">
-Two days to share your science, discover research happening across OIST, and connect with the neuroscience community.
+Four workshops run in parallel each afternoon. Registration is required.
 </p>
-<div class="join-activities">
-<div class="join-activity">
-<p><span class="activity-number">01</span> <span class="activity-name">KEYNOTE TALKS</span></p>
-</div>
-<div class="join-activity">
-<p><span class="activity-number">02</span> <span class="activity-name">SHORT TALKS</span></p>
-</div>
-<div class="join-activity">
-<p><span class="activity-number">03</span> <span class="activity-name">POSTER SESSIONS</span></p>
-</div>
-<div class="join-activity">
-<p><span class="activity-number">04</span> <span class="activity-name">SOCIAL EVENTS</span></p>
-</div>
-<div class="join-activity">
-<p><span class="activity-number">+</span> <span class="activity-name">AND MORE</span></p>
-</div>
-</div>
+<ul class="workshop-grid">
+<li class="workshop-card">
+<span class="workshop-when">DEC 7 + DEC 8 · TWO PARTS</span> <strong>Tracking Animal Behavior with DeepLabCut</strong> <span class="workshop-lead">Aleksandra Gavrilova</span> <span class="workshop-room">Room C209</span>
+</li>
+<li class="workshop-card">
+<span class="workshop-when">DEC 7 + DEC 8 · TWO PARTS</span> <strong>Quantitative behavior</strong> <span class="workshop-lead">Gautam Sridhar</span> <span class="workshop-room">Room C700</span>
+</li>
+<li class="workshop-card">
+<span class="workshop-when">DEC 7</span> <strong>Speed Collaboration</strong> <span class="workshop-lead">Kevin Max and Sergio Flores</span> <span class="workshop-room">Lab5 Atrium</span>
+</li>
+<li class="workshop-card">
+<span class="workshop-when">DEC 7</span> <strong>Building &amp; Simulating Brain Models with AI Agents in Neuro-Workflow</strong> <span class="workshop-lead">Carlos Gutierrez</span> <span class="workshop-room">Room B503</span>
+</li>
+<li class="workshop-card">
+<span class="workshop-when">DEC 8</span> <strong>From Intensity to Lifetime: Practical Analysis and New Approaches in Fiber Photometry</strong> <span class="workshop-lead">RWD Life Science Co., Ltd</span> <span class="workshop-room">Room B250</span>
+</li>
+<li class="workshop-card">
+<span class="workshop-when">DEC 8</span> <strong>Simulating Astrocytes and Neuron–Astrocyte Interactions with NEST</strong> <span class="workshop-lead">Prof Marja-Leena Linne</span> <span class="workshop-room">Room B503</span>
+</li>
+</ul>
 </div>
 <div id="registration" class="join-register">
 <p class="join-question">
-GOT A PROJECT TO SHOWCASE?<br> A TECHNIQUE TO SHARE?<br> OR JUST NEURO-CURIOUS?
+PICK A WORKSHOP<br> AND SAVE YOUR SPOT
 </p>
 <p class="join-date">
-<span>DEC</span> <span>7–8</span> <span>2026</span>
+<span>DEC</span> <span>7–8</span> <span>13:30</span>
 </p>
 <p class="registration-label">
-REGISTER HERE:
+WORKSHOP REGISTRATION:
 </p>
 <div class="registration-options">
-<p><a class="registration-option" href="https://forms.cloud.microsoft/r/kkqKdnYvbL" target="_blank"> <span class="registration-type">OIST PARTICIPANTS</span> <span class="registration-arrow">→</span> </a></p>
-<p><a class="registration-option" href="https://forms.cloud.microsoft/r/bbPqJeKp4z" target="_blank"> <span class="registration-type">RYUDAI PARTICIPANTS</span> <span class="registration-arrow">→</span> </a></p>
-<p><a class="registration-option" href="https://forms.cloud.microsoft/r/ZQ5mjBU1aR" target="_blank"> <span class="registration-type">RIKEN AND KEIO PARTICIPANTS</span> <span class="registration-arrow">→</span> </a></p>
+<p><a class="registration-option" href="https://forms.cloud.microsoft/r/hNCDsczeM9" target="_blank" rel="noopener"> <span class="registration-type">REGISTER FOR A WORKSHOP</span> <span class="registration-arrow">→</span> </a></p>
 </div>
 <p class="registration-deadline">
-<strong>REGISTRATION DEADLINE:</strong> <strike>(OCTOBER 2)</strike> → OCTOBER 9<br> Applies to all participant groups.
+For ONS participants.
 </p>
 </div>
 </div>
