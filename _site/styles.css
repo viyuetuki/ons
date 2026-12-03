@@ -1563,6 +1563,7 @@ body {
    logos (min 28px) and the taller logos in the row keep that space free. */
 
 
+
 /* ==========================================================
    9b. WORKSHOP TIMETABLE + DETAILS (in the workshops section)
    ========================================================== */
@@ -1820,7 +1821,7 @@ body {
   .sponsor-orc img      { height: 58px; }
   .sponsor-jpeaks img   { height: 36px; }
   .sponsor-oistinno img { height: 64px; }
-  .sponsor-abcam img    { height: 30px; }  /* "a" = ~22px; gaps below are 24px+ */
+  .sponsor-abcam img    { height: 22px; }  /* "a" = ~22px; gaps below are 24px+ */
   .sponsor-rwd img      { height: 32px; }
 
   .ws-table {
