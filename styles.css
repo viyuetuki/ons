@@ -1555,7 +1555,7 @@ body {
 .sponsor-orc img      { height: 70px; }
 .sponsor-jpeaks img   { height: 42px; }
 .sponsor-oistinno img { height: 80px; }  /* SVG is ~50% empty space: shows ~40px of logo */
-.sponsor-abcam img    { height: 37px; }  /* 20% smaller, per Abcam's clear-space request */
+.sponsor-abcam img    { height: 27px; }  /* 20% smaller, per Abcam's clear-space request */
 .sponsor-rwd img      { height: 38px; }
 
 /* Abcam brand rule: keep clear space of at least the height of its letter "a"
