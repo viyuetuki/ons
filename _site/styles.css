@@ -223,6 +223,28 @@ body {
 }
 
 
+/* Quarto wraps the hero links in a <p>; let the links be the flex items
+   so the gap between the buttons applies */
+.hero-actions > p {
+  display: contents;
+}
+
+
+/* second hero button: same shape as REGISTER/PROGRAM, outlined */
+.register-button-outline {
+  background: rgba(255, 255, 255, 0.55);
+
+  color: var(--ons-red) !important;
+}
+
+
+.register-button-outline:hover {
+  background: var(--ons-red);
+
+  color: white !important;
+}
+
+
 .secondary-button {
   color: var(--ons-dark) !important;
 
@@ -1511,7 +1533,7 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 1.75rem clamp(1.5rem, 3.2vw, 3rem);
+  gap: 1.75rem clamp(1.75rem, 3.2vw, 3rem);
 
   margin: 0;
   padding: 0;
@@ -1532,78 +1554,256 @@ body {
 
 .sponsor-orc img      { height: 70px; }
 .sponsor-jpeaks img   { height: 42px; }
-.sponsor-oistinno img { height: 54px; }
-.sponsor-abcam img    { height: 46px; }
+.sponsor-oistinno img { height: 80px; }  /* SVG is ~50% empty space: shows ~40px of logo */
+.sponsor-abcam img    { height: 37px; }  /* 20% smaller, per Abcam's clear-space request */
 .sponsor-rwd img      { height: 38px; }
+
+/* Abcam brand rule: keep clear space of at least the height of its letter "a"
+   (72% of the logo height: 37px -> ~27px) on every side. The gaps between
+   logos (min 28px) and the taller logos in the row keep that space free. */
 
 
 /* ==========================================================
-   9b. WORKSHOP CARDS (in the workshops section)
+   9b. WORKSHOP TIMETABLE + DETAILS (in the workshops section)
    ========================================================== */
 
-.workshop-grid {
+.ws-table {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 0.85rem 1rem;
 
-  max-width: 760px;
+  max-width: 780px;
 
   margin: 2.5rem 0 0;
+}
+
+
+.ws-col-head {
+  margin: 0;
+  padding-bottom: 0.4rem;
+
+  border-bottom: 2px solid var(--ons-red);
+
+  color: var(--ons-dark);
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+
+.ws-col-head strong {
+  margin-right: 0.4rem;
+
+  color: var(--ons-red);
+
+  font-family:
+    "Arial Narrow",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+
+.ws-col-head.ws-d1 { grid-column: 1; }
+.ws-col-head.ws-d2 { grid-column: 2; }
+.ws-bar.ws-span   { grid-column: 1 / -1; }
+.ws-bar.ws-d1     { grid-column: 1; }
+.ws-bar.ws-d2     { grid-column: 2; }
+
+
+.ws-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+
+  padding: 0.95rem 1.15rem;
+
+  background: rgba(255, 255, 255, 0.7);
+
+  border: 2px solid var(--ons-dark);
+  border-radius: 14px;
+
+  box-shadow: 4px 4px 0 var(--ons-dark);
+
+  color: var(--ons-dark);
+
+  font: inherit;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+
+/* two-day workshops run across both columns, like a bar on a timetable */
+.ws-bar.ws-span {
+  background: var(--stat-red);
+}
+
+
+.ws-bar:hover {
+  background: white;
+
+  box-shadow: 6px 6px 0 var(--ons-dark);
+
+  transform: translate(-2px, -2px);
+}
+
+
+.ws-bar:focus-visible {
+  outline: 3px solid var(--ons-blue);
+  outline-offset: 3px;
+}
+
+
+.ws-bar-tag {
+  color: var(--ons-red);
+
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+
+.ws-bar-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+
+.ws-bar-meta {
+  color: rgba(32, 37, 43, 0.8);
+
+  font-size: 0.85rem;
+}
+
+
+.ws-bar-more {
+  margin-top: 0.2rem;
+
+  color: var(--ons-blue);
+
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+
+/* ---------- Workshop details dialog (reuses the poster dialog frame) ---------- */
+
+.ws-dialog-title {
+  font-size: 1.55rem !important;
+  line-height: 1.15 !important;
+}
+
+
+.ws-dialog-lead {
+  margin: 0.35rem 0 0;
+
+  color: var(--ons-tree-blue);
+
+  font-weight: 700;
+}
+
+
+.ws-dialog-body {
+  padding: 1.2rem 1.5rem 0.5rem;
+
+  overflow-y: auto;
+
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+
+.ws-dialog-body p {
+  margin: 0 0 0.9rem;
+}
+
+
+.ws-steps {
+  margin: 0 0 1rem;
+  padding-left: 1.3rem;
+}
+
+
+.ws-steps li {
+  margin-bottom: 0.5rem;
+}
+
+
+.ws-bring-title {
+  margin: 1.4rem 0 0.6rem !important;
+
+  color: var(--ons-red);
+
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+
+.ws-bring {
+  margin: 0 0 1rem;
   padding: 0;
 
   list-style: none;
 }
 
 
-.workshop-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
+.ws-bring li {
+  position: relative;
 
-  padding: 1rem 1.15rem;
+  margin-bottom: 0.55rem;
+  padding-left: 1.8rem;
+}
 
-  background: rgba(255, 255, 255, 0.65);
+
+/* checkbox-style marker */
+.ws-bring li::before {
+  content: "✓";
+
+  position: absolute;
+  top: 0.15rem;
+  left: 0;
+
+  width: 1.15rem;
+  height: 1.15rem;
 
   border: 2px solid var(--ons-dark);
-  border-radius: 14px;
+  border-radius: 4px;
 
-  box-shadow: 4px 4px 0 var(--ons-dark);
+  background: var(--stat-green);
+
+  font-size: 0.72rem;
+  font-weight: 900;
+  line-height: 0.95rem;
+  text-align: center;
 }
 
 
-.workshop-card strong {
-  color: var(--ons-dark);
-
-  font-size: 1rem;
-  line-height: 1.3;
+.ws-bring-none {
+  color: rgba(32, 37, 43, 0.7);
 }
 
 
-.workshop-when {
-  color: var(--ons-red);
+.ws-dialog-foot {
+  padding: 0.9rem 1.5rem 1.3rem;
 
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
+  border-top: 1px solid rgba(32, 37, 43, 0.15);
 }
 
 
-.workshop-lead {
-  color: rgba(32, 37, 43, 0.85);
-
-  font-size: 0.9rem;
-}
-
-
-.workshop-room {
-  margin-top: auto;
-
-  color: var(--ons-blue);
-
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+.ws-dialog-foot .register-button {
+  font-size: 0.85rem;
 }
 
 
@@ -1614,17 +1814,35 @@ body {
   }
 
   .sponsor-logos {
-    gap: 1.5rem 2rem;
+    gap: 2rem 2rem;  /* >= Abcam "a" height when logos wrap onto rows */
   }
 
   .sponsor-orc img      { height: 58px; }
   .sponsor-jpeaks img   { height: 36px; }
-  .sponsor-oistinno img { height: 46px; }
-  .sponsor-abcam img    { height: 38px; }
+  .sponsor-oistinno img { height: 64px; }
+  .sponsor-abcam img    { height: 30px; }  /* "a" = ~22px; gaps below are 24px+ */
   .sponsor-rwd img      { height: 32px; }
 
-  .workshop-grid {
+  .ws-table {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ws-col-head {
+    display: none;
+  }
+
+  .ws-bar.ws-span,
+  .ws-bar.ws-d1,
+  .ws-bar.ws-d2 {
+    grid-column: 1;
+  }
+
+  /* stacked: two-day first, then Dec 7, then Dec 8 */
+  .ws-bar.ws-d1 { order: 1; }
+  .ws-bar.ws-d2 { order: 2; }
+
+  .ws-dialog-title {
+    font-size: 1.25rem !important;
   }
 
   .talk-list > li,
