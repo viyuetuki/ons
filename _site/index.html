@@ -305,6 +305,7 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 <span class="slot-title">From Cellular Signaling to Brain Function: Understanding Neuron–Astrocyte Interactions</span>
 <span class="slot-speaker">Prof. Marja-Leena Linne, Tampere University</span>
 <span class="slot-meta">15:00–16:00</span>
+<button type="button" class="slot-link speaker-open" data-speaker="linne" aria-haspopup="dialog">Read the abstract →</button>
 </div>
 </li>
 <li class="slot" data-type="break" data-start="16:00" data-end="17:30">
@@ -403,6 +404,7 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 <span class="slot-title">Is My “Red” Your “Red”? Comparing the Structure of Experience with the Structure of Neural Activity across Species</span>
 <span class="slot-speaker">Prof. Nao Tsuchiya, Monash University</span>
 <span class="slot-meta">15:00–16:00</span>
+<button type="button" class="slot-link speaker-open" data-speaker="tsuchiya" aria-haspopup="dialog">About the speaker →</button>
 </div>
 </li>
 <li class="slot" data-type="break" data-start="16:00" data-end="17:30">
@@ -490,6 +492,54 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 <li id="poster-d2-38"><span class="poster-num">38</span><div><span class="poster-name">Marcelo Steven Guzman Vallejos</span><span class="poster-title">Impact of Astrocyte–Neuron Interactions on Glutamate Dynamics and Behavioral Timescale Synaptic Plasticity</span></div></li>
 </ol>
 </dialog>
+
+<!-- Invited speakers: abstract / bio pop-ups -->
+<dialog class="poster-dialog ws-dialog" id="speaker-linne" aria-labelledby="speaker-linne-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DAY 01 · DEC 7 · 15:00–16:00 · INVITED SPEAKER</p>
+<p class="poster-dialog-title ws-dialog-title" id="speaker-linne-title" role="heading" aria-level="3">From Cellular Signaling to Brain Function: Understanding Neuron–Astrocyte Interactions</p>
+<p class="ws-dialog-lead">Prof. Marja-Leena Linne, Tampere University</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p class="ws-bring-title">ABSTRACT</p>
+<p>This talk will explore how experimental data and biologically derived hypotheses are used to develop mathematical models of astrocyte signaling and neuron–astrocyte interactions, and how experimental findings are used to validate computer simulations. Examples will illustrate how these approaches help us understand the underlying biological mechanisms, from intracellular astrocyte signaling to large-scale neural networks, neurovascular coupling, and BOLD-fMRI signals. A substantial part of the talk will focus on experimental neurobiology, particularly electrophysiological and imaging studies of the mechanisms underlying neuron–astrocyte interactions in the brain.</p>
+</div>
+</dialog>
+
+<dialog class="poster-dialog ws-dialog" id="speaker-tsuchiya" aria-labelledby="speaker-tsuchiya-title">
+<div class="poster-dialog-head">
+<div>
+<p class="poster-dialog-eyebrow">DAY 02 · DEC 8 · 15:00–16:00 · INVITED SPEAKER</p>
+<p class="poster-dialog-title ws-dialog-title" id="speaker-tsuchiya-title" role="heading" aria-level="3">Is My “Red” Your “Red”? Comparing the Structure of Experience with the Structure of Neural Activity across Species</p>
+<p class="ws-dialog-lead">Prof. Nao Tsuchiya, Monash University</p>
+</div>
+<button type="button" class="poster-close" aria-label="Close">×</button>
+</div>
+<div class="ws-dialog-body">
+<p class="ws-bring-title">ABOUT THE SPEAKER</p>
+<p>Naotsugu (Nao) Tsuchiya is a Professor in the School of Psychological Sciences at Monash University, Australia, and Head of the Laboratory of Qualia Structure at ATR Computational Neuroscience Laboratories, Japan. After a BS in Biology at Kyoto University, he completed his PhD in Computation and Neural Systems at Caltech with Christof Koch (2006) and postdoctoral training with Ralph Adolphs, then joined Monash in 2012, where he was an ARC Future Fellow (2013–2016).</p>
+<p>His research asks how conscious experience arises from brain activity. He introduced continuous flash suppression, now a standard method for rendering stimuli invisible, and has helped shape the field’s thinking on attention versus consciousness, “no-report” paradigms and integrated information theory. Combining psychophysics, neuroimaging, intracranial recordings and animal models from flies to humans, his group is developing brain signatures of loss of consciousness across species. His current program, the Qualia Structure approach, characterizes experience through large-scale similarity judgments and uses mathematical tools such as optimal transport and category theory to compare experiences across individuals, children, animals and AI.</p>
+<p>He leads the JSPS Transformative Research Area “Qualia Structure” (2023–2028), with further support from NHMRC, ARC, JST and the US Office of Naval Research. He was ranked among the top 50 consciousness researchers worldwide by ScholarGPS (2025) and has mentored more than 180 students and postdocs.</p>
+</div>
+</dialog>
+
+<script>
+(function () {
+  /* Invited speaker pop-ups (closing is handled by the shared .ws-dialog script) */
+  document.querySelectorAll('.speaker-open').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var dialog = document.getElementById('speaker-' + btn.getAttribute('data-speaker'));
+      if (!dialog) return;
+      if (typeof dialog.showModal === 'function') { dialog.showModal(); } else { dialog.setAttribute('open', ''); }
+      var body = dialog.querySelector('.ws-dialog-body');
+      if (body) body.scrollTop = 0;
+    });
+  });
+})();
+</script>
 
 <script>
 (function () {
