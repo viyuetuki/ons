@@ -1555,13 +1555,12 @@ body {
 .sponsor-orc img      { height: 70px; }
 .sponsor-jpeaks img   { height: 42px; }
 .sponsor-oistinno img { height: 80px; }  /* SVG is ~50% empty space: shows ~40px of logo */
-.sponsor-abcam img    { height: 27px; }  /* 20% smaller, per Abcam's clear-space request */
+.sponsor-abcam img    { height: 27px; }  /* reduced per Abcam's clear-space request (set by Vitória) */
 .sponsor-rwd img      { height: 38px; }
 
 /* Abcam brand rule: keep clear space of at least the height of its letter "a"
    (72% of the logo height: 37px -> ~27px) on every side. The gaps between
    logos (min 28px) and the taller logos in the row keep that space free. */
-
 
 
 /* ==========================================================
@@ -1821,7 +1820,7 @@ body {
   .sponsor-orc img      { height: 58px; }
   .sponsor-jpeaks img   { height: 36px; }
   .sponsor-oistinno img { height: 64px; }
-  .sponsor-abcam img    { height: 22px; }  /* "a" = ~22px; gaps below are 24px+ */
+  .sponsor-abcam img    { height: 22px; }
   .sponsor-rwd img      { height: 32px; }
 
   .ws-table {

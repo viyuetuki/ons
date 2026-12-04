@@ -125,50 +125,49 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 <span class="slot-title">Welcome from the Area Chair for Life Sciences, Prof Tom Bourguignon</span>
 </div>
 </li>
-<li class="slot" data-type="talk" data-start="09:20" data-end="10:40">
+<li class="slot" data-type="talk" data-start="09:20" data-end="10:20">
 <time class="slot-time">09:20</time>
 <div class="slot-card">
 <span class="slot-kind">SHORT TALKS · SESSION 1</span>
-<span class="slot-meta">09:20–10:40 · Room B250</span>
+<span class="slot-meta">09:20–10:20 · Room B250</span>
 <ol class="talk-list">
 <li><time>09:20</time><div><span class="talk-speaker">Jeff Wickens</span><span class="talk-title">Striatal acetylcholine dynamics in behavioral flexibility mechanisms</span></div></li>
-<li><time>09:40</time><div><span class="talk-speaker">Theodore Jerome Tinker</span><span class="talk-title">Curiosity-Driven Self-Exploration with RL, the FEP, and AIF</span></div></li>
-<li><time>10:00</time><div><span class="talk-speaker">Katsuhiko Miyazaki</span><span class="talk-title">Elucidation of the mechanism of serotonin over goal-directed behavior</span></div></li>
-<li><time>10:20</time><div><span class="talk-speaker">Dmitriy Sakharuk</span> <button type="button" class="poster-chip" data-poster="d1-23" aria-label="See poster 23">Poster 23</button><span class="talk-title">From Images to Interpretation: A QC-Driven Pipeline for Miniscope Calcium Imaging</span></div></li>
+<li><time>09:40</time><div><span class="talk-speaker">Katsuhiko Miyazaki</span><span class="talk-title">Elucidation of the mechanism of serotonin over goal-directed behavior</span></div></li>
+<li><time>10:00</time><div><span class="talk-speaker">Dmitriy Sakharuk</span> <button type="button" class="poster-chip" data-poster="d1-21" aria-label="See poster 21">Poster 21</button><span class="talk-title">From Images to Interpretation: A QC-Driven Pipeline for Miniscope Calcium Imaging</span></div></li>
 </ol>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="10:40" data-end="11:00">
-<time class="slot-time">10:40</time>
+<li class="slot" data-type="break" data-start="10:20" data-end="10:40">
+<time class="slot-time">10:20</time>
 <div class="slot-card">
 <span class="slot-title">Coffee break</span>
 </div>
 </li>
-<li class="slot" data-type="talk" data-start="11:00" data-end="12:20">
-<time class="slot-time">11:00</time>
+<li class="slot" data-type="talk" data-start="10:40" data-end="12:00">
+<time class="slot-time">10:40</time>
 <div class="slot-card">
 <span class="slot-kind">SHORT TALKS · SESSION 2</span>
-<span class="slot-meta">11:00–12:20 · Room B250</span>
+<span class="slot-meta">10:40–12:00 · Room B250</span>
 <ol class="talk-list">
-<li><time>11:00</time><div><span class="talk-speaker">Yutaka Yoshida</span><span class="talk-title">Neural circuit mechanisms underlying infant cries</span></div></li>
-<li><time>11:20</time><div><span class="talk-speaker">Gautam Sridhar</span><span class="talk-title">Unraveling phenotypic variation in multiscale behavioral dynamics</span></div></li>
-<li><time>11:40</time><div><span class="talk-speaker">Mst Ruksana Yesmin</span> <button type="button" class="poster-chip" data-poster="d1-07" aria-label="See poster 07">Poster 07</button><span class="talk-title">Locus coeruleus activity and bio-physiological dynamics during social interaction alter based on individual relationship</span></div></li>
-<li><time>12:00</time><div><span class="talk-speaker">Yang Shen</span><span class="talk-title">Reading Spike Timing Through Silence: Neural Dynamics in Sparse Spike Trains</span></div></li>
+<li><time>10:40</time><div><span class="talk-speaker">Yutaka Yoshida</span><span class="talk-title">Neural circuit mechanisms underlying infant cries</span></div></li>
+<li><time>11:00</time><div><span class="talk-speaker">Gautam Sridhar</span><span class="talk-title">Unraveling phenotypic variation in multiscale behavioral dynamics</span></div></li>
+<li><time>11:20</time><div><span class="talk-speaker">Mst Ruksana Yesmin</span> <button type="button" class="poster-chip" data-poster="d1-07" aria-label="See poster 07">Poster 07</button><span class="talk-title">Locus coeruleus activity and bio-physiological dynamics during social interaction alter based on individual relationship</span></div></li>
+<li><time>11:40</time><div><span class="talk-speaker">Yang Shen</span><span class="talk-title">Reading Spike Timing Through Silence: Neural Dynamics in Sparse Spike Trains</span></div></li>
 </ol>
 </div>
 </li>
-<li class="slot" data-type="partner" data-start="12:20" data-end="12:45">
-<time class="slot-time">12:20</time>
+<li class="slot" data-type="partner" data-start="12:00" data-end="12:30">
+<time class="slot-time">12:00</time>
 <div class="slot-card">
 <span class="slot-kind">SPONSOR TALK</span>
-<span class="slot-meta">12:20–12:45</span>
+<span class="slot-meta">12:00–12:30</span>
 <ol class="talk-list">
 <li><div><span class="talk-speaker">Meg Storan from Abcam</span><span class="talk-title">Beyond the Antibody: Integrated Research Solutions for Neuroscience Discovery</span></div></li>
 </ol>
 </div>
 </li>
-<li class="slot" data-type="break" data-start="12:45" data-end="13:30">
-<time class="slot-time">12:45</time>
+<li class="slot" data-type="break" data-start="12:30" data-end="13:30">
+<time class="slot-time">12:30</time>
 <div class="slot-card">
 <span class="slot-title">Lunch</span>
 </div>
@@ -202,7 +201,7 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 <div class="slot-card">
 <span class="slot-title">Poster session &amp; coffee break with pizza</span>
 <span class="slot-meta">16:00–17:30 · Lab5 Level D Atrium</span>
-<button type="button" class="slot-link poster-open" data-poster-day="d1">Browse the 20 posters →</button>
+<button type="button" class="slot-link poster-open" data-poster-day="d1">Browse the 19 posters →</button>
 </div>
 </li>
 </ol>
@@ -329,25 +328,24 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 </div>
 <ol class="poster-list">
 <li id="poster-d1-01"><span class="poster-num">01</span><div><span class="poster-name">Aleksandra Denisova</span><span class="poster-title is-tba">Title to be announced</span></div></li>
-<li id="poster-d1-03"><span class="poster-num">03</span><div><span class="poster-name">Arvinda Panthee</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-03"><span class="poster-num">03</span><div><span class="poster-name">Arvinda Panthee</span><span class="poster-title">Dopamine dynamics in SHR and SD rats using dLight3.8 fluorescence lifetime fiber photometry</span></div></li>
 <li id="poster-d1-05"><span class="poster-num">05</span><div><span class="poster-name">Joanna Agnieszka Komorowska-Müller</span><span class="poster-title">Early song learning experiences regulate developmental dynamics of the auditory to motor circuit in zebra finches</span></div></li>
 <li id="poster-d1-07"><span class="poster-num">07</span><div><span class="poster-name">Mst Ruksana Yesmin</span><span class="poster-title">Locus coeruleus activity and bio-physiological dynamics during social interaction alter based on individual relationship</span></div></li>
 <li id="poster-d1-09"><span class="poster-num">09</span><div><span class="poster-name">Tom Froese, Julia Zasada, and Ani Grigoryan</span><span class="poster-title">Shared awareness without increased inter-brain coupling</span></div></li>
 <li id="poster-d1-11"><span class="poster-num">11</span><div><span class="poster-name">Sourjya Baibhabee Nath</span><span class="poster-title">Targeting morphologically distinct subpopulations of olfactory output neurons constrained by molecular types and projection targets</span></div></li>
-<li id="poster-d1-13"><span class="poster-num">13</span><div><span class="poster-name">Ann Huang</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-13"><span class="poster-num">13</span><div><span class="poster-name">Ann Huang</span><span class="poster-title">Social contingency in human-agent interaction</span></div></li>
 <li id="poster-d1-15"><span class="poster-num">15</span><div><span class="poster-name">Kento Kudeken</span><span class="poster-title is-tba">Title to be announced</span></div></li>
 <li id="poster-d1-17"><span class="poster-num">17</span><div><span class="poster-name">Juan Sebastian Velez Rojas</span><span class="poster-title">Pred-VIB: Diverse Latent Geometries for Predictive Learning.</span></div></li>
-<li id="poster-d1-19"><span class="poster-num">19</span><div><span class="poster-name">Kevin Max</span><span class="poster-title is-tba">Title to be announced</span></div></li>
-<li id="poster-d1-21"><span class="poster-num">21</span><div><span class="poster-name">Seann Wang</span><span class="poster-title">Beyond Neural Encoding: Evaluating Predictive-State Organization in Biological and Artificial Speech Systems</span></div></li>
-<li id="poster-d1-23"><span class="poster-num">23</span><div><span class="poster-name">Dmitriy Sakharuk</span><span class="poster-title">From Images to Interpretation: A QC-Driven Pipeline for Miniscope Calcium Imaging</span></div></li>
-<li id="poster-d1-25"><span class="poster-num">25</span><div><span class="poster-name">Amy Yong</span><span class="poster-title is-tba">Title to be announced</span></div></li>
-<li id="poster-d1-27"><span class="poster-num">27</span><div><span class="poster-name">Kiyoto Kurima</span><span class="poster-title">Small scale In-House production of Adeno-Associated virus</span></div></li>
-<li id="poster-d1-29"><span class="poster-num">29</span><div><span class="poster-name">Oshineye Oluwabusola Rita</span><span class="poster-title is-tba">Title to be announced</span></div></li>
-<li id="poster-d1-31"><span class="poster-num">31</span><div><span class="poster-name">Toru Takahata</span><span class="poster-title">Distinct cortico-basal ganglia loop network between the pregenual and subgenual anterior cingulate cortex in the rhesus macaques.</span></div></li>
-<li id="poster-d1-33"><span class="poster-num">33</span><div><span class="poster-name">Daniel Müller-Komorowska</span><span class="poster-title">Phase-Amplitude Coupling in the Seizure Onset Zone of Epilepsy Patients</span></div></li>
-<li id="poster-d1-35"><span class="poster-num">35</span><div><span class="poster-name">Dmitrii Shipkov</span><span class="poster-title is-tba">Title to be announced</span></div></li>
-<li id="poster-d1-37"><span class="poster-num">37</span><div><span class="poster-name">Tomoyuki Mano</span><span class="poster-title">Hierarchical processing and polarization encoding in the cephalopod visual system</span></div></li>
-<li id="poster-d1-39"><span class="poster-num">39</span><div><span class="poster-name">Milan Rybar</span><span class="poster-title">Entropy dynamics differentiate deliberate and arbitrary decisions in EEG</span></div></li>
+<li id="poster-d1-19"><span class="poster-num">19</span><div><span class="poster-name">Kevin Max</span><span class="poster-title">Weight transport through spike timing for robust local gradients</span></div></li>
+<li id="poster-d1-21"><span class="poster-num">21</span><div><span class="poster-name">Dmitriy Sakharuk</span><span class="poster-title">From Images to Interpretation: A QC-Driven Pipeline for Miniscope Calcium Imaging</span></div></li>
+<li id="poster-d1-23"><span class="poster-num">23</span><div><span class="poster-name">Amy Yong</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-25"><span class="poster-num">25</span><div><span class="poster-name">Kiyoto Kurima</span><span class="poster-title">Small scale In-House production of Adeno-Associated virus</span></div></li>
+<li id="poster-d1-27"><span class="poster-num">27</span><div><span class="poster-name">Oshineye Oluwabusola Rita</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-29"><span class="poster-num">29</span><div><span class="poster-name">Toru Takahata</span><span class="poster-title">Distinct cortico-basal ganglia loop network between the pregenual and subgenual anterior cingulate cortex in the rhesus macaques.</span></div></li>
+<li id="poster-d1-31"><span class="poster-num">31</span><div><span class="poster-name">Daniel Müller-Komorowska</span><span class="poster-title">Phase-Amplitude Coupling in the Seizure Onset Zone of Epilepsy Patients</span></div></li>
+<li id="poster-d1-33"><span class="poster-num">33</span><div><span class="poster-name">Dmitrii Shipkov</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d1-35"><span class="poster-num">35</span><div><span class="poster-name">Tomoyuki Mano</span><span class="poster-title">Hierarchical processing and polarization encoding in the cephalopod visual system</span></div></li>
+<li id="poster-d1-37"><span class="poster-num">37</span><div><span class="poster-name">Milan Rybar</span><span class="poster-title">Entropy dynamics differentiate deliberate and arbitrary decisions in EEG</span></div></li>
 </ol>
 </dialog>
 
@@ -375,7 +373,7 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 <li id="poster-d2-26"><span class="poster-num">26</span><div><span class="poster-name">Takahito Fujimori</span><span class="poster-title">Primitive Representation by a Low-Dimensional Deterministic Bias on Predictive-Coding-Inspired Variational RNN</span></div></li>
 <li id="poster-d2-28"><span class="poster-num">28</span><div><span class="poster-name">Maximilian Ken Kracht</span><span class="poster-title">The role of astrocytic NMDARs regulating hippocampal circuitry</span></div></li>
 <li id="poster-d2-30"><span class="poster-num">30</span><div><span class="poster-name">Vitória Yumi Uetuki Nicoleti</span><span class="poster-title is-tba">Title to be announced</span></div></li>
-<li id="poster-d2-32"><span class="poster-num">32</span><div><span class="poster-name">Miguel Sanchez Valpuesta</span><span class="poster-title is-tba">Title to be announced</span></div></li>
+<li id="poster-d2-32"><span class="poster-num">32</span><div><span class="poster-name">Miguel Sanchez Valpuesta</span><span class="poster-title">Locomotion improves population frequency representations in the mouse auditory midbrain.</span></div></li>
 <li id="poster-d2-34"><span class="poster-num">34</span><div><span class="poster-name">Sigita Augustinaite</span><span class="poster-title">Two-photon imaging of behavioral state-dependent sensory processing – Collaborative opportunities for theorists and mathematicians</span></div></li>
 <li id="poster-d2-36"><span class="poster-num">36</span><div><span class="poster-name">Yukako Yamane</span><span class="poster-title">Predictive and reactive ECoG activity in freely moving marmosets</span></div></li>
 <li id="poster-d2-38"><span class="poster-num">38</span><div><span class="poster-name">Marcelo Steven Guzman Vallejos</span><span class="poster-title">Impact of Astrocyte–Neuron Interactions on Glutamate Dynamics and Behavioral Timescale Synaptic Plasticity</span></div></li>
