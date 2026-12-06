@@ -471,8 +471,13 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
     });
   });
 
-  /* ---------- Live "now" marker, in OIST (Japan) time ---------- */
+  /* ---------- Live "now" marker, in OIST (Japan) time ----------
+     Preview any moment with ?now=2026-12-07T09:45 in the address bar. */
   function okinawaNow() {
+    var override = /[?&]now=(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})/.exec(location.search);
+    if (override) {
+      return { date: override[1], minutes: parseInt(override[2], 10) * 60 + parseInt(override[3], 10) };
+    }
     var parts = {};
     new Intl.DateTimeFormat('en-CA', {
       timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit',
@@ -487,19 +492,53 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
     var t = hhmm.split(':');
     return parseInt(t[0], 10) * 60 + parseInt(t[1], 10);
   }
+  function clean(text) {
+    return text.replace(/\s+/g, ' ').trim();
+  }
+  /* A short human name for a slot: "Short Talks · Session 1", "Coffee break", ... */
+  function slotLabel(slot) {
+    var title = slot.querySelector('.slot-title');
+    var kind = slot.querySelector('.slot-kind');
+    var speaker = slot.querySelector('.slot-speaker');
+    if (slot.getAttribute('data-type') === 'invited' && speaker) return 'Invited talk by ' + clean(speaker.textContent).split(',')[0];
+    if (title) return clean(title.textContent);
+    if (kind) {
+      return clean(kind.textContent).toLowerCase().replace(/(^|\s)(\S)/g, function (m, sp, ch) { return sp + ch.toUpperCase(); });
+    }
+    return '';
+  }
 
   var countdown = section.querySelector('[data-countdown]');
+
+  function setStatus(text, jump, jumpLabel) {
+    if (!countdown) return;
+    countdown.textContent = text;
+    if (jump) {
+      var link = document.createElement('a');
+      link.href = '#';
+      link.className = 'program-jump';
+      link.textContent = jumpLabel || 'Jump to now ↓';
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        jump.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+      countdown.appendChild(document.createTextNode(' '));
+      countdown.appendChild(link);
+    }
+    countdown.hidden = false;
+  }
 
   function update() {
     var now = okinawaNow();
     var firstDate = days[0].getAttribute('data-date');
     var lastDate = days[days.length - 1].getAttribute('data-date');
+    var liveSlot = null, nextSlot = null, liveTalk = null, today = null, todayIndex = -1;
 
     days.forEach(function (day, i) {
       var date = day.getAttribute('data-date');
       var isToday = date === now.date;
       day.classList.toggle('is-today', isToday);
-      if (isToday) selectDay(i);
+      if (isToday) { selectDay(i); today = day; todayIndex = i; }
 
       day.querySelectorAll('.slot[data-start]').forEach(function (slot) {
         var start = toMinutes(slot.getAttribute('data-start'));
@@ -508,21 +547,54 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
         var live = isToday && now.minutes >= start && now.minutes < end;
         slot.classList.toggle('is-past', past);
         slot.classList.toggle('is-now', live);
+        slot.classList.remove('is-next');
+        if (live) liveSlot = slot;
+        if (isToday && !nextSlot && start > now.minutes) nextSlot = slot;
+
+        /* the talk running right now inside a session */
+        var talks = Array.prototype.slice.call(slot.querySelectorAll('.talk-list > li'))
+          .filter(function (li) { return li.querySelector(':scope > time'); });
+        talks.forEach(function (li, k) {
+          var tStart = toMinutes(li.querySelector(':scope > time').textContent);
+          var tEnd = k + 1 < talks.length ? toMinutes(talks[k + 1].querySelector(':scope > time').textContent) : end;
+          var on = live && now.minutes >= tStart && now.minutes < tEnd;
+          li.classList.toggle('is-now', on);
+          li.classList.toggle('is-past', live && now.minutes >= tEnd);
+          li.setAttribute('data-end', String(Math.floor(tEnd / 60)).padStart(2, '0') + ':' + String(tEnd % 60).padStart(2, '0'));
+          if (on) liveTalk = li;
+        });
       });
     });
 
-    if (countdown) {
-      var msPerDay = 86400000;
-      var daysLeft = Math.round((Date.parse(firstDate) - Date.parse(now.date)) / msPerDay);
-      if (daysLeft > 0) {
-        countdown.textContent = daysLeft === 1 ? 'Starts tomorrow!' : daysLeft + ' days to go.';
-        countdown.hidden = false;
-      } else if (now.date <= lastDate) {
-        countdown.textContent = 'Happening now — live sessions are highlighted below.';
-        countdown.hidden = false;
-      } else {
-        countdown.hidden = true;
+    if (!liveSlot && nextSlot) nextSlot.classList.add('is-next');
+    if (!countdown) return;
+
+    var msPerDay = 86400000;
+    var daysLeft = Math.round((Date.parse(firstDate) - Date.parse(now.date)) / msPerDay);
+    var dayName = today ? 'Day ' + (todayIndex + 1) : '';
+
+    if (daysLeft > 0) {
+      setStatus(daysLeft === 1 ? 'Starts tomorrow at 09:00!' : daysLeft + ' days to go.');
+    } else if (liveSlot) {
+      var text = 'Now: ' + slotLabel(liveSlot);
+      if (liveTalk) {
+        var speaker = liveTalk.querySelector('.talk-speaker');
+        if (speaker) text += ' — ' + clean(speaker.textContent);
       }
+      var endsAt = liveTalk && liveTalk.getAttribute('data-end') || liveSlot.getAttribute('data-end');
+      if (endsAt !== '23:59') text += ' (until ' + endsAt + ')';
+      text += '.';
+      if (nextSlot) text += ' Next at ' + nextSlot.getAttribute('data-start') + ': ' + slotLabel(nextSlot) + '.';
+      setStatus(text, liveTalk || liveSlot);
+    } else if (today && nextSlot) {
+      setStatus((today.querySelector('.slot.is-past') ? 'Next up at ' : 'Today is ' + dayName + '. First up at ') + nextSlot.getAttribute('data-start') + ': ' + slotLabel(nextSlot) + '.', nextSlot, 'See it ↓');
+    } else if (today && todayIndex < days.length - 1) {
+      setStatus(dayName + ' is a wrap — Day ' + (todayIndex + 2) + ' starts tomorrow at ' +
+        days[todayIndex + 1].querySelector('.slot[data-start]').getAttribute('data-start') + '.');
+    } else if (now.date <= lastDate) {
+      setStatus('That’s a wrap — thank you for joining ONS 2026!');
+    } else {
+      countdown.hidden = true;
     }
   }
 
