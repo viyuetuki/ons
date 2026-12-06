@@ -571,7 +571,7 @@ body {
 
 
 .program-intro {
-  max-width: 560px;
+  max-width: 520px;
 
   margin: 1.25rem 0 0;
 
@@ -582,11 +582,34 @@ body {
 
 
 .program-countdown {
-  display: inline-block;
+  display: block;
+  margin-top: 0.5rem;
 
   color: var(--ons-red);
 
   font-weight: 800;
+}
+
+
+.program-jump {
+  margin-left: 0.35rem;
+  padding: 0.1rem 0.6rem;
+
+  border: 2px solid var(--ons-red);
+  border-radius: 999px;
+
+  color: var(--ons-red);
+
+  font-size: 0.8em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+
+.program-jump:hover,
+.program-jump:focus-visible {
+  background: var(--ons-red);
+  color: #fff;
 }
 
 
@@ -1354,9 +1377,13 @@ body {
 }
 
 
-.slot.is-now .slot-card {
-  outline: 3px solid var(--ons-red);
-  outline-offset: 3px;
+/* Live / next blocks recolour the card's own border and shadow,
+   so the highlight follows the card's shape instead of boxing it in */
+.slot.is-now .slot-card,
+.slot.is-now:hover .slot-card {
+  border: 3px solid var(--ons-red);
+
+  box-shadow: 5px 5px 0 var(--ons-red);
 }
 
 
@@ -1368,6 +1395,43 @@ body {
   font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.15em;
+}
+
+
+/* The next block, when nothing is running yet (early morning, between days) */
+.slot.is-next .slot-card {
+  border: 3px dashed var(--ons-red);
+}
+
+
+.slot.is-next .slot-card::before {
+  content: "UP NEXT";
+
+  color: var(--ons-red);
+
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+
+/* The talk running right now inside a live session */
+.talk-list > li.is-now {
+  margin-left: -0.75rem;
+  padding-left: 0.6rem;
+
+  border-left: 4px solid var(--ons-red);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+
+.talk-list > li.is-now > time {
+  color: var(--ons-red);
+}
+
+
+.talk-list > li.is-past {
+  opacity: 0.5;
 }
 
 
