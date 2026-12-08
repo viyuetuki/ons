@@ -414,7 +414,7 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
 <button type="button" class="slot-link poster-open" data-poster-day="d2">Browse the 18 posters →</button>
 </div>
 </li>
-<li class="slot" data-type="ceremony" data-start="17:30" data-end="23:59">
+<li class="slot" data-type="ceremony" data-start="17:30" data-end="20:00">
 <time class="slot-time">17:30</time>
 <div class="slot-card">
 <span class="slot-title">Closing remarks, awards &amp; social gathering with pizza and tacos</span>
@@ -654,6 +654,18 @@ Talks in <strong>B250</strong>, posters in the <strong>Lab5 Level D Atrium</stro
     var firstDate = days[0].getAttribute('data-date');
     var lastDate = days[days.length - 1].getAttribute('data-date');
     var liveSlot = null, nextSlot = null, liveTalk = null, today = null, todayIndex = -1;
+
+    /* After the symposium: show the program as a plain archive,
+       with no live / next / past styling */
+    var lastSlots = days[days.length - 1].querySelectorAll('.slot[data-end]');
+    var finalEnd = toMinutes(lastSlots[lastSlots.length - 1].getAttribute('data-end'));
+    if (now.date > lastDate || (now.date === lastDate && now.minutes >= finalEnd)) {
+      section.querySelectorAll('.is-today, .is-past, .is-now, .is-next').forEach(function (el) {
+        el.classList.remove('is-today', 'is-past', 'is-now', 'is-next');
+      });
+      if (countdown) setStatus('That’s a wrap — thank you for joining ONS 2026! Here is this year’s full program.', document.getElementById('feedback'), 'Share your feedback ↓');
+      return;
+    }
 
     days.forEach(function (day, i) {
       var date = day.getAttribute('data-date');
