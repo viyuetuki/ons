@@ -3140,3 +3140,54 @@ body {
 .join-section .site-footer {
   margin-top: 4.5rem;
 }
+
+
+/* ---------- Post-symposium feedback survey ---------- */
+
+.feedback-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+
+  margin-top: 3rem;
+  padding: 1.6rem 2rem;
+
+  background: var(--ons-light-red);
+  border: 2px solid var(--ons-dark);
+  border-radius: 14px;
+  box-shadow: 5px 5px 0 var(--ons-red);
+}
+
+.feedback-text { max-width: 640px; }
+
+.feedback-eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--ons-red);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.feedback-card h3 {
+  margin: 0 0 0.5rem;
+  color: var(--ons-dark);
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-weight: 800;
+}
+
+.feedback-text > p:last-child {
+  margin: 0;
+  color: var(--ons-dark);
+  line-height: 1.6;
+}
+
+.feedback-button { flex-shrink: 0; }
+
+@media (max-width: 700px) {
+  .feedback-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.3rem 1.25rem;
+  }
+}
