@@ -35,7 +35,7 @@ SHARE YOUR FEEDBACK ↗
 <img src="images/gajumaru_neuron_v1.2.png" alt="ONS 2026 logo">
 </p>
 
-<p class="event-label">SEE YOU THERE</p>
+<p class="event-label">THANK YOU FOR JOINING</p>
 
 <p class="event-date">
 <span>DEC</span>
